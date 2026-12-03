@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-11-24",
+  "notice": "Harga pada katalog adalah referensi publik pesaing, bukan harga jual RasyaStore atau konfirmasi stok. Harga final menunggu biaya modal dan pemasok.",
+  "sources": {
+    "codashop": { "name": "Codashop", "url": "https://www.codashop.com/id-id/free-fire" },
+    "codashopMl": { "name": "Codashop", "url": "https://www.codashop.com/id-id/mobile-legends" },
+    "lapakgaming": { "name": "Lapakgaming", "url": "https://www.lapakgaming.com/id-id/free-fire" },
+    "lapakgamingMl": { "name": "Lapakgaming", "url": "https://www.lapakgaming.com/id-id/mobile-legends" }
+  },
+  "games": [
+    { "id": "free-fire", "name": "Free Fire", "initials": "FF", "category": "Battle Royale", "status": "active", "featured": true, "description": "Cek paket Diamond dan minta konfirmasi harga serta ketersediaan.", "fields": [{ "key": "playerId", "label": "User ID", "hint": "Masukkan Player ID Free Fire", "min": 6, "max": 20 }] },
+    { "id": "mobile-legends", "name": "Mobile Legends: Bang Bang", "initials": "ML", "category": "MOBA", "status": "active", "featured": true, "description": "Pilih Diamond MLBB, lalu minta konfirmasi harga dan bonus.", "fields": [{ "key": "playerId", "label": "User ID", "hint": "Contoh: 12345678", "min": 5, "max": 20 }, { "key": "zoneId", "label": "Zone ID", "hint": "Contoh: 1234", "min": 1, "max": 8 }] },
+    { "id": "pubg-mobile", "name": "PUBG Mobile", "initials": "PUBG", "category": "Battle Royale", "status": "development", "description": "Layanan top up PUBG Mobile sedang disiapkan." },
+    { "id": "honor-of-kings", "name": "Honor of Kings", "initials": "HOK", "category": "MOBA", "status": "development", "description": "Layanan Honor of Kings sedang disiapkan." },
+    { "id": "genshin-impact", "name": "Genshin Impact", "initials": "GI", "category": "RPG", "status": "development", "description": "Layanan Genshin Impact sedang disiapkan." },
+    { "id": "call-of-duty-mobile", "name": "Call of Duty Mobile", "initials": "CODM", "category": "FPS", "status": "development", "description": "Layanan Call of Duty Mobile sedang disiapkan." },
+    { "id": "roblox", "name": "Roblox", "initials": "RBX", "category": "Sandbox", "status": "development", "description": "Layanan Roblox sedang disiapkan." },
+    { "id": "valorant", "name": "Valorant", "initials": "VAL", "category": "FPS", "status": "development", "description": "Layanan Valorant sedang disiapkan." },
+    { "id": "arena-breakout", "name": "Arena Breakout", "initials": "AB", "category": "FPS", "status": "development", "description": "Layanan Arena Breakout sedang disiapkan." },
+    { "id": "undawn", "name": "Undawn", "initials": "UND", "category": "Survival", "status": "development", "description": "Layanan Undawn sedang disiapkan." },
+    { "id": "wild-rift", "name": "League of Legends: Wild Rift", "initials": "WR", "category": "MOBA", "status": "development", "description": "Layanan Wild Rift sedang disiapkan." },
+    { "id": "clash-of-clans", "name": "Clash of Clans", "initials": "COC", "category": "Strategy", "status": "development", "description": "Layanan Clash of Clans sedang disiapkan." },
+    { "id": "clash-royale", "name": "Clash Royale", "initials": "CR", "category": "Strategy", "status": "development", "description": "Layanan Clash Royale sedang disiapkan." },
+    { "id": "sausage-man", "name": "Sausage Man", "initials": "SM", "category": "Battle Royale", "status": "development", "description": "Layanan Sausage Man sedang disiapkan." },
+    { "id": "point-blank", "name": "Point Blank", "initials": "PB", "category": "FPS", "status": "development", "description": "Layanan Point Blank sedang disiapkan." },
+    { "id": "stumble-guys", "name": "Stumble Guys", "initials": "SG", "category": "Party", "status": "development", "description": "Layanan Stumble Guys sedang disiapkan." },
+    { "id": "blood-strike", "name": "Blood Strike", "initials": "BS", "category": "Battle Royale", "status": "development", "description": "Layanan Blood Strike sedang disiapkan." }
+  ],
+  "products": {
+    "free-fire": [
+      { "id": "ff-5", "amount": 5, "salePrice": null, "references": { "codashop": 901, "lapakgaming": 901 } },
+      { "id": "ff-12", "amount": 12, "salePrice": null, "references": { "codashop": 1802, "lapakgaming": 1989 } },
+      { "id": "ff-20", "amount": 20, "salePrice": null, "available": false },
+      { "id": "ff-50", "amount": 50, "salePrice": null, "references": { "codashop": 7207, "lapakgaming": 7217 } },
+      { "id": "ff-70", "amount": 70, "salePrice": null, "references": { "codashop": 9009, "lapakgaming": 9602 } },
+      { "id": "ff-100", "amount": 100, "salePrice": null, "references": { "lapakgaming": 13979 } },
+      { "id": "ff-140", "amount": 140, "salePrice": null, "references": { "codashop": 18018, "lapakgaming": 19455 } },
+      { "id": "ff-210", "amount": 210, "salePrice": null, "references": { "lapakgaming": 29182 } },
+      { "id": "ff-355", "amount": 355, "salePrice": null, "references": { "codashop": 45045, "lapakgaming": 48220 } },
+      { "id": "ff-500", "amount": 500, "salePrice": null, "references": { "lapakgaming": 68473 } },
+      { "id": "ff-720", "amount": 720, "salePrice": null, "references": { "codashop": 90090, "lapakgaming": 96442 } },
+      { "id": "ff-1450", "amount": 1450, "salePrice": null, "references": { "codashop": 180180, "lapakgaming": 194813 } },
+      { "id": "ff-2180", "amount": 2180, "salePrice": null, "references": { "codashop": 270270, "lapakgaming": 289377 } },
+      { "id": "ff-3640", "amount": 3640, "salePrice": null, "references": { "codashop": 450450, "lapakgaming": 483410 } }
+    ],
+    "mobile-legends": [
+      { "id": "ml-5", "amount": 5, "base": 5, "bonus": 0, "salePrice": null, "references": { "codashop": 1661, "lapakgaming": 1706 } },
+      { "id": "ml-12", "amount": 12, "base": 11, "bonus": 1, "salePrice": null, "references": { "codashop": 3764, "lapakgaming": 3974 } },
+      { "id": "ml-19", "amount": 19, "base": 17, "bonus": 2, "salePrice": null, "references": { "codashop": 5914, "lapakgaming": 6248 } },
+      { "id": "ml-28", "amount": 28, "base": 25, "bonus": 3, "salePrice": null, "references": { "codashop": 8602, "lapakgaming": 9150 } },
+      { "id": "ml-36", "amount": 36, "salePrice": null, "available": false },
+      { "id": "ml-44", "amount": 44, "base": 40, "bonus": 4, "salePrice": null, "references": { "codashop": 12903, "lapakgaming": 13637 } },
+      { "id": "ml-59", "amount": 59, "base": 53, "bonus": 6, "salePrice": null, "references": { "codashop": 17204, "lapakgaming": 18147 } },
+      { "id": "ml-85", "amount": 85, "base": 77, "bonus": 8, "salePrice": null, "references": { "codashop": 24730, "lapakgaming": 26115 } },
+      { "id": "ml-170", "amount": 170, "base": 154, "bonus": 16, "salePrice": null, "references": { "codashop": 49459, "lapakgaming": 52189 } },
+      { "id": "ml-240", "amount": 240, "base": 217, "bonus": 23, "salePrice": null, "references": { "codashop": 69888, "lapakgaming": 73827 } },
+      { "id": "ml-296", "amount": 296, "base": 256, "bonus": 40, "salePrice": null, "references": { "codashop": 86016, "lapakgaming": 90825 } },
+      { "id": "ml-408", "amount": 408, "base": 367, "bonus": 41, "salePrice": null, "references": { "codashop": 118272, "lapakgaming": 124954 } },
+      { "id": "ml-568", "amount": 568, "base": 503, "bonus": 65, "salePrice": null, "references": { "codashop": 161280, "lapakgaming": 170272 } },
+      { "id": "ml-875", "amount": 875, "base": 774, "bonus": 101, "salePrice": null, "references": { "codashop": 247296, "lapakgaming": 261024 } },
+      { "id": "ml-1167", "amount": 1167, "salePrice": null, "available": false },
+      { "id": "ml-2010", "amount": 2010, "base": 1708, "bonus": 302, "salePrice": null, "references": { "codashop": 537600, "lapakgaming": 568312 } }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.rs-store-banners{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin:20px 0 26px}
+.rs-store-banner{display:block;min-width:0;overflow:hidden;border:1px solid #2b3d59;border-radius:15px;background:linear-gradient(145deg,#111c2b,#090d14);color:#eef5ff;text-decoration:none}
+.rs-store-banner__image{display:grid;place-items:center;min-height:120px;max-height:280px;overflow:hidden;background:#080d14}
+.rs-store-banner__image img{display:block;width:100%;height:auto;max-height:280px;object-fit:contain}
+.rs-store-banner__title{display:block;padding:10px 13px;font-size:12px;font-weight:800;letter-spacing:.04em}
+.rs-store-banner:hover{border-color:#5a87c4}
+.rs-store-banners[hidden]{display:none}

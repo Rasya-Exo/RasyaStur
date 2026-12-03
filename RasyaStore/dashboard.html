@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#080a0f">
+ <title>Dashboard Admin | RasyaStore</title>
+ <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+ <main class="dashboard-shell">
+  <header class="dashboard-topbar">
+   <a class="brand" href="index.html" aria-label="RasyaStore"><span class="brand-mark">R</span><span>RASYA<span class="brand-light">STORE</span><small>ADMIN DASHBOARD</small></span></a>
+   <div class="topbar-actions"><a class="back-link" href="index.html">Lihat website</a><button class="quiet-button" id="adminLogoutButton" type="button">Keluar</button></div>
+  </header>
+  <div class="dashboard-notice" id="dashboardStatus" role="status" aria-live="polite">Memeriksa sesi dan hak akses…</div>
+  <div class="dashboard-layout" id="dashboardOverview" hidden>
+   <nav class="dashboard-nav" aria-label="Menu admin">
+    <button type="button" class="dashboard-nav__item is-active" data-admin-view="overview">Overview</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="products" data-admin-filter="free_fire">Katalog Free Fire</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="products" data-admin-filter="mobile_legends">Katalog Mobile Legends</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="testimonials" data-admin-filter="direct">Testimoni Direct</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="testimonials" data-admin-filter="rekber">Testimoni Rekber</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="orders">Pesanan</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="products" data-admin-filter="stock">Stok</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="banners">Banner</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="announcements">Pengumuman</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="media">Foto / Media</button>
+    <button type="button" class="dashboard-nav__item" data-admin-view="settings">Pengaturan</button>
+   </nav>
+   <div class="dashboard-panels">
+    <section class="dashboard-panel" data-admin-panel="overview" aria-labelledby="dashboardTitle">
+     <p class="eyebrow">OVERVIEW</p><h1 id="dashboardTitle">Dashboard RasyaStore</h1>
+     <p class="muted">Statistik berikut dibaca langsung dari database.</p>
+     <div class="dashboard-metrics" id="dashboardMetrics" aria-live="polite"></div>
+     <h2>Aktivitas terbaru</h2><div id="dashboardActivity" class="dashboard-list"></div>
+    </section>
+    <section class="dashboard-panel" data-admin-panel="products" hidden aria-labelledby="productsAdminTitle">
+     <p class="eyebrow">KATALOG GAME</p><h1 id="productsAdminTitle">Kelola akun game</h1>
+     <form class="admin-form" id="productForm">
+      <input type="hidden" name="id">
+      <label>Game<select name="game" required><option value="free_fire">Free Fire</option><option value="mobile_legends">Mobile Legends</option></select></label>
+      <label>Nama produk<input name="product_name" maxlength="160" required></label>
+      <label>ID akun yang aman ditampilkan<input name="public_account_id" maxlength="80"></label>
+      <label>Harga (Rp)<input name="price" type="number" min="0" step="1000" required></label>
+      <label>Deskripsi<textarea name="description" maxlength="5000" rows="3"></textarea></label>
+      <label>Detail akun (JSON)<textarea name="attributes" rows="4" placeholder='{"level": 50, "skins_count": 10}'></textarea></label>
+      <label>Metode login (pisahkan koma)<input name="login_methods" maxlength="300" placeholder="Google, Facebook"></label>
+      <label>Foto produk<input name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+      <label>Status stok<select name="status"><option value="available">Tersedia</option><option value="reserved">Dipesan</option><option value="sold">Terjual</option></select></label>
+      <label>Urutan tampil<input name="sort_order" type="number" value="0" step="1"></label>
+      <label class="admin-check"><input name="is_active" type="checkbox" checked> Tampilkan di katalog publik</label>
+      <div class="admin-form__actions"><button class="primary-button" type="submit">Simpan produk</button><button class="quiet-button" type="reset">Kosongkan</button></div>
+      <p class="admin-form__status" data-form-status role="status" aria-live="polite"></p>
+     </form>
+     <div class="dashboard-list" id="adminProductsList"></div>
+    </section>
+    <section class="dashboard-panel" data-admin-panel="testimonials" hidden aria-labelledby="testimonialsAdminTitle">
+     <p class="eyebrow">MODERASI PEMBELI</p><h1 id="testimonialsAdminTitle">Kelola testimoni</h1>
+     <form class="admin-form" id="testimonialForm">
+      <input type="hidden" name="id">
+      <label>Kategori<select name="category"><option value="direct">TESTIMONI DIRECT</option><option value="rekber">TESTIMONI REKBER</option></select></label>
+      <label>Nama tampilan pembeli<input name="display_name" maxlength="100" required></label>
+      <label>Tanggal transaksi<input name="transaction_date" type="date"></label>
+      <label>Pesan/deskripsi<textarea name="message" maxlength="3000" rows="3"></textarea></label>
+      <label>Status transaksi<select name="transaction_status"><option value="waiting">MENUNGGU</option><option value="in_progress">DIPROSES</option><option value="success">BERHASIL</option><option value="cancelled">DIBATALKAN</option></select></label>
+      <label>Status verifikasi<select name="verification_status"><option value="pending">MENUNGGU VERIFIKASI</option><option value="verified">TERVERIFIKASI</option><option value="rejected">DITOLAK</option></select></label>
+      <label>Foto bukti (JPG, PNG, WEBP; maks. 12 MB/foto)<input name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+      <label>Urutan tampil<input name="display_order" type="number" value="0" step="1"></label>
+      <div class="admin-form__actions"><button class="primary-button" type="submit">Simpan testimoni</button><button class="quiet-button" type="reset">Kosongkan</button></div>
+      <p class="admin-form__status" data-form-status role="status" aria-live="polite"></p>
+     </form>
+     <div class="dashboard-list" id="adminTestimonialsList"></div>
+    </section>
+    <section class="dashboard-panel" data-admin-panel="orders" hidden aria-labelledby="ordersAdminTitle"><p class="eyebrow">TRANSAKSI</p><h1 id="ordersAdminTitle">Pesanan</h1><p class="muted">Data pesanan hanya dapat dilihat admin.</p><div class="dashboard-list" id="adminOrdersList"></div></section>
+    <section class="dashboard-panel" data-admin-panel="announcements" hidden aria-labelledby="announcementsAdminTitle"><p class="eyebrow">INFORMASI TOKO</p><h1 id="announcementsAdminTitle">Pengumuman</h1><form class="admin-form" id="announcementForm"><input type="hidden" name="id"><label>Judul<input name="title" maxlength="180" required></label><label>Isi<textarea name="body" maxlength="10000" rows="5"></textarea></label><label>Mulai tayang<input name="starts_at" type="datetime-local"></label><label>Selesai tayang<input name="ends_at" type="datetime-local"></label><label class="admin-check"><input name="is_published" type="checkbox"> Terbitkan</label><div class="admin-form__actions"><button class="primary-button" type="submit">Simpan pengumuman</button><button class="quiet-button" type="reset">Kosongkan</button></div><p class="admin-form__status" data-form-status role="status" aria-live="polite"></p></form><div class="dashboard-list" id="adminAnnouncementsList"></div></section>
+    <section class="dashboard-panel" data-admin-panel="banners" hidden aria-labelledby="bannersAdminTitle"><p class="eyebrow">MEDIA TOKO</p><h1 id="bannersAdminTitle">Banner</h1><form class="admin-form" id="bannerForm"><input type="hidden" name="id"><label>Judul<input name="title" maxlength="180" required></label><label>URL tujuan (opsional)<input name="link_url" type="url" maxlength="1000"></label><label>Gambar banner (JPG, PNG, WEBP; maks. 12 MB)<input name="image" type="file" accept="image/jpeg,image/png,image/webp"></label><label>Urutan tampil<input name="sort_order" type="number" value="0" step="1"></label><label class="admin-check"><input name="is_active" type="checkbox"> Aktifkan banner</label><div class="admin-form__actions"><button class="primary-button" type="submit">Simpan banner</button><button class="quiet-button" type="reset">Kosongkan</button></div><p class="admin-form__status" data-form-status role="status" aria-live="polite"></p></form><div class="dashboard-list" id="adminBannersList"></div></section>
+    <section class="dashboard-panel" data-admin-panel="media" hidden aria-labelledby="mediaAdminTitle"><p class="eyebrow">STORAGE</p><h1 id="mediaAdminTitle">Foto / Media</h1><p class="muted">Pratinjau file yang dipakai produk, testimoni, dan banner. Edit atau hapus file dari modul asalnya agar referensi database tetap konsisten.</p><div class="admin-media-grid" id="adminMediaList"></div></section>
+    <section class="dashboard-panel" data-admin-panel="settings" hidden aria-labelledby="settingsAdminTitle"><p class="eyebrow">AKUN ADMIN</p><h1 id="settingsAdminTitle">Pengaturan</h1><p class="muted" id="adminAccountEmail"></p><form class="admin-form" id="passwordForm"><label>Password baru<input name="password" type="password" minlength="10" autocomplete="new-password" required></label><label>Ulangi password baru<input name="confirm_password" type="password" minlength="10" autocomplete="new-password" required></label><div class="admin-form__actions"><button class="primary-button" type="submit">Ubah password</button></div><p class="admin-form__status" data-form-status role="status" aria-live="polite"></p></form><p class="muted">Pengelolaan peran admin hanya dilakukan pemilik database melalui SQL yang ditinjau.</p></section>
+   </div>
+  </div>
+ </main>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+ <script src="supabase-client.js?v=20261202-db-reconcile"></script>
+ <script src="dashboard.js?v=20261202-db-reconcile"></script>
+</body>
+</html>

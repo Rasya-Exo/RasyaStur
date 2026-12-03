@@ -1,0 +1,23 @@
+﻿{
+    "checkedAt":  "2026-12-01",
+    "items":  [
+                  {
+                      "imageSource":  "Google Play app icon from the official DANA publisher listing",
+                      "source":  "https://play.google.com/store/apps/details?id=id.dana",
+                      "id":  "dana",
+                      "file":  "dana.png"
+                  },
+                  {
+                      "imageSource":  "Vector wallet mark drawn for this UI following the official ShopeePay icon description and color guidance",
+                      "source":  "https://product.shopeepay.co.id/products/brand-guidelines",
+                      "id":  "shopeepay",
+                      "file":  "shopeepay.svg"
+                  },
+                  {
+                      "imageSource":  "Bank Indonesia logo artwork; public-domain attribution is documented on Wikimedia Commons",
+                      "source":  "https://commons.wikimedia.org/wiki/File:QRIS_logo.svg",
+                      "id":  "qris",
+                      "file":  "qris.svg"
+                  }
+              ]
+}

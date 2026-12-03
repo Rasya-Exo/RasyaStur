@@ -1,0 +1,141 @@
+﻿{
+    "checkedAt":  "2026-12-01",
+    "items":  [
+                  {
+                      "id":  "arena-breakout",
+                      "file":  "arena-breakout.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.proximabeta.mf.uamo",
+                      "imageSource":  "https://play-lh.googleusercontent.com/vL-xYJhmXTiaQewThy9DMHkk_zdtSHqKcRDp8iYip6C-OB764enYRA1CrmHSRoW1rsAEkyJT5a8By3ADMbd5=s512",
+                      "bytes":  349344,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "blood-strike",
+                      "file":  "blood-strike.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.netease.newspike",
+                      "imageSource":  "https://play-lh.googleusercontent.com/pcsb/AEecphabVQajrH-RKz1DCtRd4rZownWjm8YlUejU-BzsuI8sk2fLUBnynMSCM7qxwwUMusLKmt6jyAbq9DMw3nKbb5Ypb0IjExM=s512",
+                      "bytes":  424117,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "call-of-duty-mobile",
+                      "file":  "call-of-duty-mobile.jpg",
+                      "source":  "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+                      "imageSource":  "https://play-lh.googleusercontent.com/cKXlbU72_2wSXdjcD_zPWED3EVaaOQVqqHgiA9JoRQMprYen49arNUMTngcRc9UWLnv-ANT9gyQBDQpvAn61lg=s512",
+                      "bytes":  130105,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "clash-of-clans",
+                      "file":  "clash-of-clans.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.supercell.clashofclans",
+                      "imageSource":  "https://play-lh.googleusercontent.com/sFmWfYbYp_2ea7VRMTnwd3gjIBrPGXHj_d_ab1_k1q1p2OMk4riGMF1vqxdhONOtTYOt_BVpk7a4AYcKU68LNGQ=s512",
+                      "bytes":  349216,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "clash-royale",
+                      "file":  "clash-royale.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.supercell.clashroyale",
+                      "imageSource":  "https://play-lh.googleusercontent.com/z0rspJKftanEI7MA4WOdypbaaHfeKy4UjoawRGKf4Ys3v6LrrcleZWOfms7XK-J33Oqyfm3DlFd4Z_eKWafVFg=s512",
+                      "bytes":  365034,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "free-fire",
+                      "file":  "free-fire.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.dts.freefireth",
+                      "imageSource":  null,
+                      "bytes":  451724,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "genshin-impact",
+                      "file":  "genshin-impact.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact",
+                      "imageSource":  "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O=s512",
+                      "bytes":  254617,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "honor-of-kings",
+                      "file":  "honor-of-kings.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal",
+                      "imageSource":  "https://play-lh.googleusercontent.com/hEm5NVeEv7UfFJaK8GZdfWe7p3DB_VvYx57qIEHbR0tMV_NToziH0Vbgd6CxLiWF-iURpAe-jsC_UGUDt0diPQ=s512",
+                      "bytes":  449959,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "mobile-legends",
+                      "file":  "mobile-legends.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.mobile.legends",
+                      "imageSource":  null,
+                      "bytes":  439277,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "point-blank",
+                      "file":  "point-blank.png",
+                      "source":  "https://www.zepetto.com/",
+                      "imageSource":  "https://www.zepetto.com/images/v2/bi_pb.png",
+                      "bytes":  24882,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "pubg-mobile",
+                      "file":  "pubg-mobile.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.tencent.ig",
+                      "imageSource":  "https://play-lh.googleusercontent.com/Se7jR6A5R0Mk9ClaIguf46yi2K3k32JsqKb3gAtrktIh3JwnFfxrQRmG9GLvdMpbxbMrReUOxzDkStxGxNo-5Q=s512",
+                      "bytes":  523803,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "roblox",
+                      "file":  "roblox.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.roblox.client",
+                      "imageSource":  "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE=s512",
+                      "bytes":  6477,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "sausage-man",
+                      "file":  "sausage-man.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.GlobalSoFunny.Sausage",
+                      "imageSource":  "https://play-lh.googleusercontent.com/BHndtD-MFEtMOD309dnCU4yCU5q8Ay-XnAQTlB7fopVOebLGEqQbPvD8NVvUoWnoX1rSebcOJAinfq9uvzt0=s512",
+                      "bytes":  265447,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "stumble-guys",
+                      "file":  "stumble-guys.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies",
+                      "imageSource":  "https://play-lh.googleusercontent.com/NW7_ezBVEWM3ovtvz57SrSNJw-n9C78cV8PSz2sjhp5eCmtBAawQ3CE3VR3Da9hESb8QQ1hhz2wEFg71y1rG=s512",
+                      "bytes":  243285,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "undawn",
+                      "file":  "undawn.png",
+                      "source":  "https://play.google.com/store/apps/details?id=com.tencent.cosg",
+                      "imageSource":  "https://play-lh.googleusercontent.com/n1lmlKbq1lI8Oyi_T0TGAdbBYickrZQFmsnZaK21XGy9GAJqMUsgnz6nGZjeT5OgVh8TKksiFBhZLgrgaDIOLA=s512",
+                      "bytes":  507150,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "valorant",
+                      "file":  "valorant.webp",
+                      "source":  "https://playvalorant.com/en-us/",
+                      "imageSource":  "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cbf4460132cdfeb2a97fad5f9dd25ba0bc058f76-128x128.png?accountingTag=VAL?w=1200\u0026h=630\u0026fm=webp\u0026fit=crop\u0026crop=center",
+                      "bytes":  14866,
+                      "ok":  true
+                  },
+                  {
+                      "id":  "wild-rift",
+                      "file":  "wild-rift.jpg",
+                      "source":  "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift",
+                      "imageSource":  "https://play-lh.googleusercontent.com/7-kbcpgrCOE1mleJ9g0d61sJeoqKcQRIj4iFvJ8DjPlRIfocOWfOQsXzKWw2I5oHySVdbjR2fvzfCCz1FYQ-RQ=s512",
+                      "bytes":  187646,
+                      "ok":  true
+                  }
+              ]
+}

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<!-- RasyaStore WEB 1.0.5 | Supabase cloud connection -->
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0f"><title>RasyaStore WEB 1.0.5 — RASYA STUR Official Website</title>
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261202-wordmark-crown-v3">
+<link rel="stylesheet" href="catalog.css?v=20261129-catalog">
+<link rel="stylesheet" href="testimonials.css?v=20261129-testimonials">
+<link rel="stylesheet" href="store-content.css?v=20261129-content">
+<link rel="stylesheet" href="testimony-editor.css?v=20261124-editor-fixes">
+
+<link rel="stylesheet" href="scroll-effects.css">
+<link rel="stylesheet" href="social-downloader.css?v=20261202-social-v2">
+<style id="rs-targeted-glow-overrides">
+/* Hilangkan halo ambient dan glow ungu/biru pada background, pertahankan border dan warna komponen. */
+.welcome{box-shadow:0 22px 75px #0008!important}
+#profilePage .banner:before,#profilePage .banner:after{box-shadow:none!important}
+.rs-feature-page .hero h2{animation:none!important;text-shadow:none!important}
+.card:hover,.rs-featured-card:hover{box-shadow:0 16px 42px #0006!important}
+.rs-feature-card:hover,.rs-featured-card:hover,.rs-feature-item:hover,.rs-faq details:hover,#rsTestimonialsList>*:hover,#rsAnnouncementsList>*:hover{box-shadow:0 18px 45px #0008!important}
+</style>
+
+<style id="rs-typography-refinement">
+/* Feature pages sit after main in the current markup; compensate for main bottom padding and restore the shared content width. */
+#app>.rs-feature-page{width:min(1080px,calc(100% - 36px));margin:-70px auto 0}
+
+/* Typography scale and shared page rhythm */
+main{font-size:15px;line-height:1.65;letter-spacing:0}
+main h1{line-height:1.12;letter-spacing:-.04em}
+main h2{line-height:1.2;letter-spacing:-.025em}
+main h3{line-height:1.35;letter-spacing:-.012em}
+main p{line-height:1.68}
+main .eyebrow,main .category{line-height:1.45}
+main .page>.hero{margin:0 0 22px}
+main .page>.hero h2{margin:5px 0 9px;font-size:clamp(26px,3.4vw,34px)}
+main .page>.hero p{max-width:66ch;margin:0;color:var(--muted)}
+main .page>.hero .eyebrow{margin-bottom:4px}
+main label,main .label{line-height:1.45}
+
+/* Testimonials: keep the notice, buyer entries, dates, and proof images easy to scan. */
+#testimonialsPage>.hero{margin-bottom:20px}
+#testimonialsPage>.rs-feature-item{margin:0 0 16px;padding:clamp(17px,2.5vw,22px);text-align:left}
+#testimonialsPage>.rs-feature-item h3{margin:0 0 7px;font-size:16px;line-height:1.4}
+#testimonialsPage>.rs-feature-item p{margin:0;max-width:78ch;font-size:13px;line-height:1.65}
+#rsTestimonialsList,#rsAnnouncementsList{display:grid;gap:14px;min-width:0}
+#rsTestimonialsList{margin:0 0 18px}
+#rsTestimonialsList>.rs-feature-item,#rsAnnouncementsList>.rs-feature-item{display:grid;gap:9px;min-width:0;margin:0;padding:clamp(16px,2.5vw,22px);text-align:left}
+#rsTestimonialsList .rs-notice-top{align-items:flex-start;gap:8px 14px}
+#rsTestimonialsList .rs-notice-top h3{min-width:0;margin:0;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+#rsTestimonialsList .rs-notice-top .rs-history-meta{flex:0 0 auto;text-align:right}
+#rsTestimonialsList .rs-feature-item p,#rsAnnouncementsList .rs-feature-item p{margin:0;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+#rsTestimonialsList .rs-feature-item p.rs-history-meta{font-size:12px;line-height:1.55}
+#rsTestimonialsList .rs-proof-thumb{display:block;width:min(100%,260px);max-height:320px;object-fit:contain;object-position:left center;margin:3px 0 0;border-radius:12px}
+#rsAnnouncementsList{margin:0 0 18px}
+#rsAnnouncementsList .rs-feature-item h3{margin:0;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+#testimonialsPage>[data-go],#helpPage>.rs-help-back,#announcementsPage>[data-go]{margin-top:6px}
+
+/* Help center */
+#helpPage>.hero{margin-bottom:20px}
+#helpPage>.rs-help-tools{width:100%;margin:0 0 16px;padding:16px; text-align:left}
+#helpPage .rs-help-tools label{margin:0 0 8px;text-align:left;font-size:11px;line-height:1.45}
+#rsHelpSearch{display:block;width:100%;min-height:46px;line-height:1.4}
+#rsHelpSearchState{margin:8px 0 0;line-height:1.55}
+#rsHelpList{display:grid;gap:10px;margin:0 0 18px}
+#rsHelpList details{margin:0;padding:16px 18px}
+#rsHelpList summary{padding-right:18px;font-size:14px;line-height:1.5;text-wrap:pretty}
+#rsHelpList details p{max-width:76ch;margin:10px 0 0;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+#helpPage>.rs-help-contact,#helpPage>.rs-help-back{min-height:44px}
+#helpPage>.rs-help-back{margin-left:10px}
+
+/* Owner and local buyer profile */
+#profilePage .banner{position:relative;z-index:1}
+#profilePage .profile-card{position:relative;z-index:2;padding:0 clamp(17px,3vw,26px) 26px}
+#profilePage .rs-profile-owner{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;margin:10px 0 24px;text-align:center}
+#profilePage .avatar{position:relative;z-index:3;width:112px;height:112px;aspect-ratio:1/1;box-sizing:border-box;flex:0 0 112px;margin:0 auto;border:4px solid #111824;border-radius:50%;outline:2px solid #5d83da;outline-offset:0;box-shadow:0 0 26px #3868ed66;object-fit:cover;object-position:center 42%;overflow:hidden}
+#profilePage .rs-profile-owner__identity{width:100%;min-width:0;text-align:center}
+#profilePage .rs-profile-owner .eyebrow{margin:0 0 8px;line-height:1.4}
+#profilePage .rs-owner-name{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;margin:0;text-align:center;line-height:1.2;text-wrap:balance}
+#profilePage img.rs-verified{display:block;width:44px;height:44px;flex:0 0 44px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;object-fit:contain;filter:drop-shadow(0 0 5px #168cff88);animation:none}
+#profilePage .details{align-items:stretch;gap:12px}
+#profilePage .detail{min-width:0;padding:15px 16px}
+#profilePage .detail .label{line-height:1.45;overflow-wrap:anywhere}
+#profilePage .detail .value{line-height:1.4;overflow-wrap:anywhere}
+#profilePage .profile-card>.rs-subtle{line-height:1.6}
+@media(max-width:600px){#profilePage .rs-profile-owner{gap:10px;margin:10px 0 22px}#profilePage .avatar{width:98px;height:98px;flex-basis:98px}#profilePage .rs-profile-owner .eyebrow{margin-bottom:6px}#profilePage .rs-owner-name{flex-wrap:nowrap;font-size:clamp(20px,6.8vw,29px);white-space:nowrap}#profilePage img.rs-verified{width:34px;height:34px;flex-basis:34px}}
+.rs-buyer-panel{padding:clamp(17px,3vw,22px)}
+.rs-buyer-panel h2{margin:4px 0 6px;font-size:clamp(21px,3vw,26px);line-height:1.25}
+.rs-buyer-panel>.rs-subtle{line-height:1.6}
+.rs-buyer-panel .details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rs-buyer-panel .detail{min-width:0;padding:14px 15px}
+.rs-buyer-panel .detail .label{line-height:1.45;overflow-wrap:anywhere}
+.rs-buyer-panel .detail .value{font-size:clamp(15px,2vw,18px);line-height:1.4;overflow-wrap:anywhere}
+.rs-buyer-panel .field{margin:14px 0}
+#rsSaveBuyer{min-height:44px}
+
+/* Home, payment, and COD text rhythm */
+#homePage .rs-hero-copy h1{font-size:clamp(43px,7.2vw,78px);line-height:1;letter-spacing:-.04em}
+#homePage .rs-hero-copy p{max-width:50ch;font-size:15px;line-height:1.72}
+#homePage .rs-hero-actions{gap:10px}
+#homePage .rs-hero-actions .btn,#rsFeaturedOpen{min-height:46px}
+#homePage .rs-featured-top h2{font-size:clamp(21px,2.5vw,26px);line-height:1.25}
+#homePage .rs-featured-top p{max-width:58ch;line-height:1.6}
+#homePage .rs-featured-content{min-width:0}
+#homePage .rs-featured-content h3{line-height:1.35;overflow-wrap:anywhere}
+#homePage .rs-featured-content p{line-height:1.6;overflow-wrap:anywhere}
+#homePage .rs-feature-card h3{line-height:1.35}
+#homePage .rs-feature-card p{line-height:1.65}
+#paymentPage>.hero,#codPage>.hero{margin-bottom:20px}
+#paymentPage .payment-grid{align-items:start;gap:16px}
+#paymentPage .card.pay{min-width:0;padding:clamp(17px,3vw,24px)}
+#paymentPage .card.pay h3{margin:3px 0 8px;line-height:1.35;overflow-wrap:anywhere}
+#paymentPage .card.pay>p{line-height:1.65;overflow-wrap:anywhere}
+#paymentPage .copy-row{align-items:center;gap:10px;min-width:0}
+#paymentPage .copy-row .value{min-width:0;line-height:1.4}
+#confirmForm .field{margin:14px 0}
+#confirmForm label{line-height:1.5}
+#confirmForm input,#confirmForm select{min-height:46px;line-height:1.4}
+#confirmForm button{min-height:44px}
+#codPage .rs-cod-layout{align-items:stretch;gap:16px}
+#codPage .rs-cod-form,#codPage .rs-cod-map-card{min-width:0;padding:clamp(17px,3vw,22px)}
+#codPage .rs-cod-form h3,#codPage .rs-cod-map-card h3{line-height:1.35}
+#codPage .rs-cod-form p,#codPage .rs-cod-map-card p{line-height:1.65}
+#codPage .rs-cod-tip{line-height:1.65;overflow-wrap:anywhere}
+
+/* Welcome and login */
+#loginScreen .welcome,#thanksScreen .welcome{width:min(560px,100%);text-align:center}
+#loginScreen .welcome h1,#thanksScreen .welcome h1{line-height:1.12;text-wrap:balance}
+#loginScreen .welcome p,#thanksScreen .welcome p{max-width:58ch;margin-inline:auto;line-height:1.72}
+#loginScreen .welcome .field,#thanksScreen .welcome .field{text-align:left}
+#loginScreen .welcome label,#thanksScreen .welcome label{text-align:left}
+#loginScreen .welcome input,#thanksScreen .welcome input,#loginScreen .welcome button,#thanksScreen .welcome button{min-height:46px}
+
+@media(max-width:760px){
+ main .page>.hero{margin-bottom:18px}
+ #homePage .rs-hero-copy h1{justify-content:center;font-size:clamp(42px,10.5vw,60px);line-height:1}
+ #homePage .rs-featured-card{gap:13px}
+ #homePage .rs-featured-content{flex:1 1 calc(100% - 80px)}
+ #homePage .rs-featured-card .btn{width:100%}
+ #profilePage .profile-card{padding-bottom:22px}
+}
+@media(max-width:520px){
+ main{font-size:14px}
+ main .page>.hero h2{font-size:clamp(24px,7vw,29px)}
+ main .page>.hero p{font-size:14px}
+ #testimonialsPage>.rs-feature-item{padding:16px}
+ #rsTestimonialsList>.rs-feature-item,#rsAnnouncementsList>.rs-feature-item{padding:16px;gap:8px}
+ #rsTestimonialsList .rs-notice-top{flex-wrap:wrap}
+ #rsTestimonialsList .rs-notice-top .rs-history-meta{flex-basis:100%;text-align:left}
+ #rsHelpList details{padding:14px 15px}
+ #rsHelpList summary{font-size:13px}
+ #rsHelpList details p{font-size:13px}
+ .rs-buyer-panel .details{grid-template-columns:minmax(0,1fr)}
+ #paymentPage .copy-row{align-items:flex-start;flex-direction:column}
+ #paymentPage .copy-row .btn{width:100%}
+ #codPage .rs-cod-layout{grid-template-columns:minmax(0,1fr)}
+ #homePage .rs-featured-mark{width:56px;height:56px;flex-basis:56px}
+ #loginScreen .welcome,#thanksScreen .welcome{padding:clamp(22px,6vw,32px)}
+}
+
+/* Testimonial photo gallery: preserve each source image's full aspect ratio. */
+#rsTestimonialsList{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:clamp(16px,2vw,24px);}
+#rsTestimonialsList>.rs-testimonial-photo{position:relative;display:flex;flex-direction:column;gap:12px;width:100%;height:clamp(420px,44vw,520px);box-sizing:border-box;min-width:0;margin:0;padding:14px;border:1px solid #287bdf;border-radius:20px;background:linear-gradient(155deg,#101c2d,#080d16 72%);box-shadow:0 12px 30px #0007,0 0 18px #167cff18;overflow:hidden;transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease;}
+#rsTestimonialsList>.rs-testimonial-photo:hover{transform:translateY(-4px);border-color:#66b4ff;box-shadow:0 17px 36px #0009,0 0 22px #1684ff35!important;}
+.rs-testimonial-photo__head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:38px;}
+.rs-testimonial-photo__meta{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;}
+.rs-testimonial-photo__title{margin:0;color:#eef5ff;font-size:14px;font-weight:850;letter-spacing:.08em;line-height:1.3;}
+.rs-testimonial-photo__verified{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;padding:6px 9px;border:1px solid #377fd4;border-radius:999px;background:#102644;color:#b9dcff;font-size:10px;font-weight:850;letter-spacing:.07em;}
+.rs-testimonial-photo__image{display:block;flex:1 1 auto;width:100%;height:100%;min-height:0;max-width:100%;object-fit:contain;object-position:center;border:1px solid #243854;border-radius:13px;background:#060a11;}
+.rs-testimonial-photo__number{position:absolute;top:62px;left:24px;z-index:1;display:grid;place-items:center;min-width:46px;height:38px;padding:0 9px;border:1px solid #88c9ff;border-radius:12px;background:linear-gradient(145deg,rgba(42,119,214,.94),rgba(9,27,53,.94) 72%);box-shadow:inset 0 1px 0 #ffffff45,0 5px 16px #0009,0 0 18px #258cff55;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);color:#f4faff;font-family:"Trebuchet MS","Segoe UI",sans-serif;font-size:14px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.045em;text-shadow:0 1px 8px #8ccaffaa;pointer-events:none;}
+.rs-testimonial-photo__sold{align-self:flex-start;margin:0;padding:6px 10px;border:1px solid #315f9b;border-radius:999px;background:#10213a;color:#d9eaff;font-size:10px;font-weight:850;letter-spacing:.09em;line-height:1.2;}
+@media(max-width:860px){#rsTestimonialsList{grid-template-columns:repeat(2,minmax(0,1fr));}#rsTestimonialsList>.rs-testimonial-photo{height:clamp(420px,58vw,520px);}}
+@media(max-width:560px){#rsTestimonialsList{grid-template-columns:minmax(0,1fr);gap:18px;}#rsTestimonialsList>.rs-testimonial-photo{height:clamp(480px,135vw,580px);padding:14px;}}
+@media(prefers-reduced-motion:reduce){#rsTestimonialsList>.rs-testimonial-photo{transition:none;}#rsTestimonialsList>.rs-testimonial-photo:hover{transform:none;}}
+
+/* Native cinematic testimonial image viewer. */
+.rs-testimonial-photo__image,.rs-proof-thumb{cursor:zoom-in;}
+.rs-testimonial-photo__image:focus-visible,.rs-proof-thumb:focus-visible{outline:2px solid #78baff;outline-offset:3px;}
+.rs-testimonial-viewer{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;visibility:hidden;pointer-events:none;opacity:0;background:rgba(2,6,14,.82);backdrop-filter:blur(0);-webkit-backdrop-filter:blur(0);transition:opacity .42s cubic-bezier(.2,.75,.25,1),backdrop-filter .42s ease,-webkit-backdrop-filter .42s ease,visibility .42s;}
+.rs-testimonial-viewer.is-open{visibility:visible;pointer-events:auto;opacity:1;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+.rs-testimonial-viewer__image{position:fixed;z-index:1;top:50%;left:50%;display:block;width:auto;height:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 108px);object-fit:contain;transform:translate(-50%,-50%);transform-origin:center center;touch-action:none;user-select:none;-webkit-user-drag:none;will-change:transform;}
+.rs-testimonial-viewer__close,.rs-testimonial-viewer__controls button{position:fixed;z-index:2;display:grid;place-items:center;min-width:44px;height:44px;padding:0 12px;border:1px solid #4a8bd0;border-radius:13px;color:#eef6ff;background:rgba(9,20,36,.94);box-shadow:0 8px 26px #0008,0 0 18px #167cff24;font:inherit;font-size:15px;font-weight:700;line-height:1;cursor:pointer;backdrop-filter:blur(10px);}
+.rs-testimonial-viewer__close{top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));font-size:26px;}
+.rs-testimonial-viewer__controls{position:fixed;z-index:2;left:50%;bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:8px;transform:translateX(-50%);padding:8px;border:1px solid #284a71;border-radius:17px;background:rgba(5,12,22,.84);box-shadow:0 10px 32px #0008;backdrop-filter:blur(12px);}
+.rs-testimonial-viewer__controls button{position:static;min-width:44px;height:42px;border-radius:11px;}
+.rs-testimonial-viewer__controls button:hover,.rs-testimonial-viewer__close:hover{border-color:#8ac4ff;background:#10243d;}
+.rs-testimonial-viewer:fullscreen{background:#02050beF;}
+@media(max-width:560px){.rs-testimonial-viewer__image{max-width:calc(100vw - 20px);max-height:calc(100dvh - 112px);}.rs-testimonial-viewer__controls{gap:6px;padding:6px;}.rs-testimonial-viewer__controls button{min-width:42px;height:42px;padding:0 10px;}}
+@media(prefers-reduced-motion:reduce){.rs-testimonial-viewer,.rs-testimonial-viewer__image{transition-duration:1ms!important;}}
+</style>
+
+</head>
+<body>
+
+<!-- 1. WEBSITE CONFIGURATION -->
+
+<!-- 2. HTML STRUCTURE -->
+<div id="rsLoader" role="status" aria-label="Memuat website RASYA STUR">
+  <div class="rs-loader-inner">
+    <img id="rsLoaderLogo" class="rs-loader-logo" alt="Chibi Rasya Stur">
+    <div class="rs-loader-name">RASYA STUR</div>
+    <div class="rs-loader-caption">PREPARING YOUR EXPERIENCE</div>
+    <div class="rs-loader-track"><div class="rs-loader-bar"></div></div>
+  </div>
+</div>
+<section id="loginScreen" class="screen"><div class="wrap"><div class="welcome">
+ <img class="logo-mark" id="welcomeLogo" alt="Chibi Rasya Stur"><div class="welcome-tag">OFFICIAL WEBSITE · SINCE 2022 - 2027</div><div class="eyebrow rs-welcome-eyebrow">YOUR DIGITAL ACCESS</div>
+ <h1>WELCOME TO<br>RASYA STUR</h1><div class="welcome-line"></div><p>Senang kamu mampir.</p><p>Semua informasi, grup rekomendasi, saluran terbaru, dan akses pembayaran Rasya Stur ada di satu tempat. Silakan masuk dan temukan yang kamu butuhkan.</p>
+ <div class="field rs-login-field"><label for="rsLoginName">NAMA BUYER (OPSIONAL · MAKSIMAL 10 KARAKTER)</label><input id="rsLoginName" maxlength="10" autocomplete="nickname" placeholder="Maksimal 10 karakter"></div>
+ <button class="btn full" id="loginBtn">LOGIN →</button>
+</div></div></section>
+<section id="thanksScreen" class="screen hidden"><div class="wrap"><div class="welcome">
+ <img class="logo-mark" id="thanksLogo" alt="Chibi Rasya Stur"><div class="welcome-tag">Access successfully granted</div><div class="eyebrow rs-welcome-eyebrow">YOU ARE IN</div><h1>ACCESS GRANTED</h1><div class="welcome-line"></div>
+ <p id="rsWelcomeGreeting">Selamat datang di ruang resmi Rasya Stur.</p><p>Terima kasih sudah berkunjung. Sekarang kamu bisa menjelajahi grup, mengikuti saluran informasi, dan melihat panduan pembayaran dengan lebih mudah.</p>
+ <button class="btn full" id="exploreBtn">MULAI MENJELAJAHI →</button>
+</div></div></section>
+<div id="app" class="hidden"><header><div class="rs-top-status"><span class="rs-status-brand"><i></i> RASYA STUR</span><span class="rs-status-time" id="rsTopClock">--:--</span><label class="rs-zone-label" for="rsTimezone">ZONA</label><select id="rsTimezone" class="rs-zone-select" aria-label="Pilih zona waktu"><option value="WIB">WIB</option><option value="WITA">WITA</option><option value="WIT">WIT</option></select></div><div class="wrap navbar">
+ <a class="brand profile-link" href="#profil" id="openProfile" aria-label="Buka profil Rasya Stur"><img class="mini-mark" id="headerLogo" alt="Chibi Rasya Stur"><div>RASYA STUR<small>LIHAT PROFIL ↗</small></div></a>
+ <div class="rs-menu-wrap"><button class="rs-menu-toggle" id="rsMenuToggle" type="button" aria-label="Buka menu" aria-expanded="false">⋮</button><div class="rs-menu-panel hidden" id="rsMenuPanel" role="menu" aria-label="Menu utama">
+<button class="rs-menu-item active" data-page="home" role="menuitem">Beranda</button><button class="rs-menu-item" data-page="catalog" role="menuitem">Katalog Akun</button><a class="rs-topup-menu-item" href="webtopup.html" role="menuitem">Top Up Game <span>HALU</span></a><button class="rs-menu-item" data-page="groups" role="menuitem">Grup &amp; Channel</button><button class="rs-menu-item" data-page="payment" role="menuitem">Pembayaran</button><button class="rs-menu-item" data-page="cod" role="menuitem">Metode COD</button><button class="rs-menu-item" data-page="socialDownloader" role="menuitem">Social Downloader</button><button class="rs-menu-item" data-page="testimonials" role="menuitem">Testimoni</button><button class="rs-menu-item" data-page="editor" role="menuitem">Edit Testimoni</button><button class="rs-menu-item" data-page="help" role="menuitem">Pusat Bantuan</button><button class="rs-menu-item" data-page="bug" role="menuitem">Akses Owner</button>
+</div></div>
+</div></header>
+<main class="wrap">
+<section class="page" id="homePage">
+<div class="rs-store-banners" id="rsStoreBanners" hidden aria-label="Banner RasyaStore"></div>
+<p class="rs-buyer-greeting" id="rsBuyerGreeting">SELAMAT DATANG <span>RasyaStore</span></p>
+<div class="rs-home-hero"><div class="rs-hero-copy"><div class="eyebrow">OFFICIAL DIGITAL SPACE</div><h1><span class="rs-wordmark-rasya">RASYA</span> <span class="rs-wordmark-stur-wrap"><span class="rs-wordmark-stur">STUR</span><img class="rs-wordmark-crown" src="assets/pribadi/rasya-wordmark-crown.svg" alt="" aria-hidden="true"></span></h1><p>Semua akses komunitas, informasi, pembayaran, dan COD dalam satu tempat.</p><div class="rs-hero-actions"><button class="btn" data-go="groups">JELAJAHI KOMUNITAS →</button><button class="btn secondary" data-go="cod">PILIH METODE COD</button><button class="btn secondary" data-go="testimonials">TESTIMONI</button></div><div class="rs-hero-signature">RASYA STUR <i>·</i> OFFICIAL WEBSITE</div></div><div class="rs-hero-art" aria-hidden="true"><div class="rs-orbit orbit-one"></div><div class="rs-orbit orbit-two"></div><div class="rs-portal"></div><img class="rs-hero-emblem" src="assets/pribadi/rasya-stur-royal-emblem.png" alt=""></div></div>
+
+<article class="rs-feature-card rs-catalog-promo"><div class="category">ACCOUNT MARKET</div><h3>Katalog Akun Game</h3><p>Lihat akun Free Fire dan Mobile Legends yang sedang tersedia.</p><button class="btn secondary full" type="button" data-go="catalog">BUKA KATALOG AKUN</button></article>
+<div class="rs-featured-wrap"><div class="rs-featured-top"><div><div class="eyebrow">FEATURED COMMUNITY</div><h2>REKOMENDASI UNGGULAN</h2><p>Pilihan komunitas yang ditampilkan dari daftar rekomendasi.</p></div><span class="rs-featured-tag">PILIHAN RASYA</span></div><article class="rs-featured-card"><img class="rs-featured-mark" id="rsFeaturedMark" alt="Foto profil Rasya Stur"><div class="rs-featured-content"><div class="category" id="rsFeaturedCategory">COMMUNITY SPOTLIGHT</div><h3 id="rsFeaturedName">Rekomendasi komunitas</h3><p id="rsFeaturedDesc">Buka daftar grup dan channel untuk melihat semua rekomendasi.</p></div><button class="btn" id="rsFeaturedOpen" type="button" data-go="groups">BUKA REKOMENDASI →</button></article></div>
+<div class="hero rs-home-services-hero"><div class="eyebrow">RASYA STUR SERVICES</div><h2>INFORMASI &amp; LAYANAN</h2><p>Akses informasi buyer, bantuan, dan pengumuman resmi.</p></div>
+<div class="rs-feature-grid">
+  <article class="rs-feature-card"><div class="category">BUYER EXPERIENCE</div><h3>Testimoni Buyer</h3><p>Lihat ulasan dan pengalaman buyer.</p><button class="btn secondary full" data-go="testimonials">BUKA TESTIMONI →</button></article>
+  <article class="rs-feature-card"><div class="category">CUSTOMER SUPPORT</div><h3>Pusat Bantuan</h3><p>Temukan jawaban pertanyaan dan hubungi admin.</p><button class="btn secondary full" data-go="help">BUKA BANTUAN →</button></article>
+  <article class="rs-feature-card"><div class="category">OFFICIAL UPDATE</div><h3>Papan Pengumuman</h3><p>Informasi dan pembaruan resmi RASYA STUR.</p><button class="btn secondary full" data-go="announcements">LIHAT PENGUMUMAN →</button></article>
+  <article class="rs-feature-card"><div class="category">DIGITAL TOOLS</div><h3>SOCIAL DOWNLOADER</h3><p>Download media dari platform sosial yang didukung dalam satu tempat.</p><button class="btn secondary full" data-go="socialDownloader">BUKA SOCIAL DOWNLOADER</button></article>
+</div>
+</section>
+<section class="page hidden rs-feature-page" id="catalogPage" aria-labelledby="catalogTitle">
+ <div class="hero"><div class="eyebrow">RASYSTORE ACCOUNT MARKET</div><h2 id="catalogTitle">KATALOG AKUN GAME</h2><p>Pilih akun yang sesuai dan hubungi admin untuk detail pemesanan.</p></div>
+ <div class="rs-testimonial-tabs rs-catalog-stock-tabs" role="group" aria-label="Filter stok katalog">
+  <button class="rs-testimonial-tab is-active" type="button" data-catalog-stock="remaining" aria-pressed="true">STOK MASIH</button>
+  <span class="rs-testimonial-tabs__separator" aria-hidden="true">|</span>
+  <button class="rs-testimonial-tab" type="button" data-catalog-stock="sold" aria-pressed="false">STOK SOLD</button>
+ </div>
+ <p id="rsCatalogStatus" class="rs-catalog-status" role="status" aria-live="polite">Memuat katalog…</p>
+ <div id="rsCatalogGrid" class="rs-catalog-grid"></div>
+ <nav class="rs-catalog-pagination" id="rsCatalogPagination" aria-label="Halaman katalog"></nav>
+</section>
+<dialog id="rsProductDialog" class="rs-product-dialog" aria-labelledby="rsProductTitle">
+ <button class="rs-product-close" type="button" data-close-product aria-label="Tutup detail">×</button>
+ <div id="rsProductDetail"></div>
+</dialog>
+<section class="page hidden rs-feature-page" id="bugPage" aria-labelledby="ownerBaitTitle">
+ <div class="owner-bait-wrap">
+  <div class="bug-panel-head"><span>LOCAL OWNER ACCESS</span><span class="bug-dot" aria-hidden="true"></span></div>
+  <h2 id="ownerBaitTitle">VERIFIKASI AKSES OWNER</h2>
+  <p class="owner-bait-copy">Masuk untuk melanjutkan ke area owner RasyaStore.</p>
+  <form id="ownerBaitForm" autocomplete="off">
+   <label for="ownerBaitEmail">EMAIL OWNER</label><input id="ownerBaitEmail" type="email" autocomplete="off" placeholder="Email owner" required>
+   <label for="ownerBaitPassword">PASSWORD</label><input id="ownerBaitPassword" type="password" autocomplete="new-password" placeholder="Password" required>
+   <div class="owner-bait-row"><a id="ownerBaitForgot" href="prank/login.admin.html">Lupa sandi?</a></div>
+   <p id="ownerBaitStatus" class="owner-bait-status" role="status" aria-live="polite"></p>
+   <button class="btn full" type="submit">MASUK</button>
+  </form>
+  <button class="btn secondary full owner-bait-back" type="button" data-go="home">KEMBALI KE BERANDA</button>
+ </div>
+</section>
+<section class="page hidden" id="groupsPage"><div class="hero"><div class="eyebrow">Community</div><h2>WHATSAPP COMMUNITY</h2><p>Temukan grup dan saluran rekomendasi Rasya Stur.</p></div>
+<div class="community-heading"><img id="communityChibiGroup" class="community-chibi" alt="Chibi Rasya Stur"><div><div class="eyebrow">01 · WHATSAPP GROUP</div><h2>GRUP WHATSAPP</h2><p>Gabung ke ruang komunitas dan diskusi.</p></div></div>
+<div class="grid" id="groupCards"></div>
+<div class="community-heading channel-heading"><img id="communityChibiChannel" class="community-chibi" alt="Chibi Rasya Stur"><div><div class="eyebrow">02 · WHATSAPP CHANNEL</div><h2>WHATSAPP CHANNEL</h2><p>Ikuti saluran untuk mendapatkan informasi terbaru.</p></div></div>
+<div class="grid" id="channelCards"></div></section>
+<section class="page hidden" id="paymentPage"><div class="hero"><div class="eyebrow">Secure payment information</div><h2>SYSTEM PEMBAYARAN</h2><p>Gunakan informasi pembayaran di bawah ini dan lakukan konfirmasi kepada admin setelah transfer.</p></div>
+<div class="payment-grid">
+<article class="card pay"><div class="category">DANA</div><h3>Informasi DANA</h3><div class="label">NOMOR DANA</div><div class="copy-row"><span class="value" id="danaNumber"></span><button class="btn secondary" id="copyDana">SALIN</button></div><div class="label">INISIAL</div><div class="value" id="danaInitial"></div></article>
+<article class="card pay"><div class="category">QR PAYMENT</div><h3>QRIS ALL PAY</h3><p>PEMBAYARAN ALL PAY TANPA BIAYA ADMIN</p><div class="qris-box"><img class="qris" id="qrisImage" alt="QRIS All Pay Rasya Stur"></div><button class="btn secondary full" id="zoomQris">PERBESAR QRIS</button><p class="note">QRIS ditampilkan dari gambar asli yang kamu bagikan.</p></article>
+<article class="card pay"><div class="category">PAYMENT CONFIRMATION</div><h3>KONFIRMASI PEMBAYARAN</h3><p>Sudah melakukan pembayaran? Silakan isi format berikut untuk melakukan konfirmasi kepada admin.</p>
+<form id="confirmForm" novalidate>
+<div class="field"><label for="waName">NAMA SESUAIKAN DI WA</label><input id="waName" maxlength="60" placeholder="Contoh: rasya stur 01" autocomplete="name" required></div>
+<div class="field"><label for="waSuffix">NOMOR EKOR WHATSAPP</label><input id="waSuffix" inputmode="numeric" maxlength="4" placeholder="Contoh: 0613" required></div>
+<div class="field"><label for="paymentMethod">STATUS / METODE TRANSFER</label><select id="paymentMethod" required><option value="">Pilih metode transfer</option><option value="TF MELALUI QRIS">TF MELALUI QRIS</option><option value="TF MELALUI DANA">TF MELALUI DANA</option></select></div>
+<div class="field"><label for="paymentAmount">TOTAL TRANSFER (RP)</label><input id="paymentAmount" type="number" inputmode="numeric" min="1" step="1" placeholder="Contoh: 50000" required></div>
+<div class="field"><label for="proofImage">FOTO BUKTI TRANSFER</label><input id="proofImage" type="file" accept="image/*" required><p class="note">Pilih foto bukti transfer terlebih dahulu. Setelah WhatsApp terbuka, kirim foto tersebut di chat admin.</p><img id="proofPreview" class="proof-preview hidden" alt="Pratinjau bukti transfer"></div>
+<p class="form-message" id="formMessage" role="status" aria-live="polite"></p><button class="btn full" id="adminSubmit" type="button" disabled>MENUJU ADMIN →</button></form></article>
+</div></section>
+<section class="page hidden rs-feature-page" id="codPage">
+ <div class="hero"><div class="eyebrow">Meetup location · RASYA STUR</div><h2>METODE COD</h2><p>Pilih daerah COD untuk melihat titik temu. Pastikan lokasi dan ciri kendaraan sudah benar sebelum menghubungi admin.</p></div>
+ <div class="rs-cod-layout">
+  <article class="rs-feature-item rs-cod-form">
+   <div class="category">01 · PILIH AREA</div><h3>LOKASI COD</h3>
+   <div class="field"><label for="rsCodLocation">PILIH DAERAH KAMU</label><select id="rsCodLocation"><option value="">Pilih lokasi COD</option><option value="Rancadaka">Rancadaka</option><option value="Sampir">Sampir</option><option value="Sarmaja">Sarmaja</option><option value="Rawadesa">Rawadesa</option><option value="Ciawitali">Ciawitali</option><option value="Alun-Alun Pusakanagara">Alun-Alun Pusakanagara</option><option value="Masjid Sarmaja">Masjid Sarmaja</option><option value="Siwalan">Siwalan</option></select></div>
+   <div class="field"><label for="rsCodMotor">CIRI-CIRI MOTOR</label><input id="rsCodMotor" type="text" minlength="20" maxlength="100" autocomplete="off" aria-describedby="rsCodMotorHint" placeholder="Contoh: Motor matic warna hitam dengan stiker merah"><small id="rsCodMotorHint" class="rs-subtle">Minimal 20 karakter teks. Angka tidak diterima.</small></div>
+   <p class="rs-subtle">Pilih lokasi untuk menampilkan peta dan titik temu yang disarankan.</p>
+   <div class="rs-cod-summary" id="rsCodSummary">Pilih lokasi COD terlebih dahulu.</div>
+   <button class="btn full" id="rsCodContact" type="button" disabled>LANGSUNG CHAT ADMIN →</button>
+  </article>
+  <article class="rs-feature-item rs-cod-map-card"><div class="category">02 · MAP TITIK TEMU</div><h3 id="rsCodMapTitle">PETA LOKASI COD</h3><div class="rs-map-frame rs-map-wait"><iframe id="rsCodMap" title="Peta titik temu COD" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="about:blank"></iframe><div class="rs-map-placeholder" id="rsMapPlaceholder"><span class="rs-map-pin">⌖</span><strong>PILIH LOKASI DULU</strong><small>Peta titik temu akan muncul setelah kamu memilih daerah COD.</small></div><div class="rs-map-zoom hidden" id="rsMapZoom"><button type="button" id="rsMapZoomIn" aria-label="Perbesar peta">+</button><button type="button" id="rsMapZoomOut" aria-label="Perkecil peta">−</button></div></div><a id="rsCodMapLink" class="rs-map-link hidden" href="https://www.google.com/maps/search/?api=1&query=Kantor%20Desa%20Rancadaka%2C%20Subang%2C%20Jawa%20Barat" target="_blank" rel="noopener">BUKA PETA DI GOOGLE MAPS ↗</a></article>
+ </div>
+ <div class="rs-cod-tip">Gunakan titik temu yang ditampilkan di peta. Atur waktu pertemuan langsung bersama admin.</div>
+ <button class="btn secondary" data-go="home" type="button">← KEMBALI KE BERANDA</button>
+</section>
+<section class="page hidden" id="profilePage"><div class="profile-wrap"><div class="top"><div class="profile-brand"><img id="profileLogo" alt="Foto profil Rasya Stur"><div>RASYA STUR<small>OFFICIAL PROFILE</small></div></div><button class="back" id="backFromProfile" type="button">← KEMBALI</button></div><div class="banner"><div class="anime-eyes" aria-hidden="true"><span class="anime-eye"></span><span class="anime-eye"></span></div><div class="banner-label">RASYA STUR · OFFICIAL PROFILE</div></div><section class="profile-card"><div class="rs-profile-owner"><img class="avatar" id="profileAvatar" alt="Foto profil Rasya Stur"><div class="rs-profile-owner__identity"><div class="eyebrow">PROFILE OWNER</div><h1 class="rs-owner-name">Rasya Adi Putra <img class="rs-verified" src="assets/pribadi/owner-verified-badge.png?v=20261123" alt="Verified badge" title="Profil owner terverifikasi"></h1></div></div><div class="details"><div class="detail"><div class="label">NAMA</div><div class="value">Rasya Adi Putra</div></div><div class="detail"><div class="label">BERDIRI SEJAK</div><div class="value">2022 - selesai</div></div></div><h2>OPEN COD HANYA DAERAH</h2><p class="rs-subtle">Klik lokasi untuk membuka titik temu di Google Maps.</p><div class="areas cod-areas">
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=Rancadaka%2C%20Pusakanagara%2C%20Kabupaten%20Subang%2C%20Jawa%20Barat" title="Titik temu di Rancadaka, Subang, Jawa Barat" target="_blank" rel="noopener">Rancadaka ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=Sampir%2C%20Pusakanagara%2C%20Kabupaten%20Subang%2C%20Jawa%20Barat" title="Titik temu di Sampir, Subang, Jawa Barat" target="_blank" rel="noopener">Sampir ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=Sarmaja%2C%20Rancadaka%2C%20Pusakanagara%2C%20Kabupaten%20Subang%2C%20Jawa%20Barat" title="Titik temu di Sarmaja, Subang, Jawa Barat" target="_blank" rel="noopener">Sarmaja ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=Masjid%20Rawadesa%2C%20Rancadaka%2C%20Pusakanagara%2C%20Kabupaten%20Subang%2C%20Jawa%20Barat" title="Titik temu di masjid Rawadesa, Subang, Jawa Barat" target="_blank" rel="noopener">Rawadesa ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=PV8G%2BM3G%2C+Pusakaratu%2C+Pusakanagara%2C+Subang" target="_blank" rel="noopener">Ciawitali ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=PV8G%2BM3G%2C+Pusakaratu%2C+Pusakanagara%2C+Subang" target="_blank" rel="noopener">Alun-Alun Pusakanagara ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=Kantor%20Desa%20Rancadaka%2C%20Subang%2C%20Jawa%20Barat" target="_blank" rel="noopener">Masjid Sarmaja ↗</a>
+<a class="area" href="https://www.google.com/maps/search/?api=1&query=-6.2502%2C107.9038" title="Desa Patimban · -6.2502, 107.9038" target="_blank" rel="noopener">Siwalan ↗</a>
+</div>
+</section>
+<section class="rs-buyer-panel rs-buyer-flip" id="rsBuyerPanel">
+ <div class="rs-buyer-flip-inner">
+  <div class="rs-buyer-face rs-buyer-front" aria-hidden="false">
+   <div class="rs-buyer-panel-head"><div><div class="eyebrow">BUYER ACCOUNT</div><h2 class="rs-buyer-title">PROFIL BUYER</h2><p class="rs-subtle">Informasi akun yang tersimpan pada browser/perangkat ini.</p></div><button class="rs-buyer-pencil" id="rsEditBuyerToggle" type="button" aria-label="Edit profil buyer" aria-expanded="false" aria-controls="rsBuyerEditFields"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.2 5.2 4.6 4.6M4 20l4.1-.9L19 8.2a2.1 2.1 0 0 0-3-3L5.1 16.1 4 20Z"/><path d="M13 20h7"/></svg></button></div>
+   <div class="details">
+    <div class="detail"><div class="label">NAMA BUYER</div><div class="value" id="rsBuyerName">Pengunjung</div></div>
+    <div class="detail"><div class="label">TANGGAL BERGABUNG</div><div class="value" id="rsBuyerJoined">Belum tercatat</div></div>
+    <div class="detail"><div class="label">STATUS AKUN</div><div class="value" id="rsBuyerStatus">Profil lokal</div></div>
+    <div class="detail"><div class="label">NOMOR WHATSAPP (4 DIGIT AKHIR)</div><div class="value" id="rsBuyerSuffix">Belum diisi</div></div>
+   </div>
+   <p class="rs-subtle rs-buyer-storage-note">Profil dan riwayat perubahan tersimpan lokal di browser. Alamat IP tidak dikumpulkan.</p>
+  </div>
+  <div class="rs-buyer-face rs-buyer-edit-face" id="rsBuyerEditFields" aria-hidden="true" inert>
+   <div class="rs-buyer-panel-head"><div><div class="eyebrow">BUYER ACCOUNT</div><h2 class="rs-buyer-title">UBAH PROFIL</h2><p class="rs-subtle">Perbarui nama buyer atau 4 digit akhir WhatsApp.</p></div><button class="rs-buyer-cancel" id="rsCancelBuyerEdit" type="button">← KEMBALI</button></div>
+   <div class="field"><label for="rsEditBuyerName">UBAH NAMA BUYER</label><input id="rsEditBuyerName" maxlength="10" placeholder="Maksimal 10 karakter" autocomplete="nickname"></div>
+   <div class="field"><label for="rsEditBuyerSuffix">4 DIGIT AKHIR WHATSAPP (OPSIONAL)</label><input id="rsEditBuyerSuffix" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="Contoh: 0613"></div>
+   <button class="btn secondary" id="rsSaveBuyer" type="button">SIMPAN PROFIL</button>
+   <p class="rs-subtle rs-buyer-storage-note">Riwayat perubahan masuk ke JSON lokal browser. IP hanya simulasi dan tidak direkam.</p>
+  </div>
+ </div>
+</section>
+<div class="foot">© <span id="profileYear"></span> RASYA STUR · Official Website</div></div></section></main>
+
+
+<section class="page hidden rs-feature-page" id="testimonialsPage">
+  <div class="hero rs-testimonials-heading"><div><div class="eyebrow">Buyer Experience</div><h2>TESTIMONI BUYER</h2></div><button class="btn secondary rs-testimonials-back" data-go="home" type="button">← KEMBALI</button></div>
+  <div class="rs-feature-item rs-flip-card" id="rsOfficialTestimonialCard" role="button" tabindex="0" aria-pressed="false" aria-label="Balik kartu testimoni resmi">
+   <div class="rs-flip-inner">
+    <div class="rs-flip-face rs-flip-front"><h3>TESTIMONI RESMI</h3><p class="rs-subtle">Testimoni ditambahkan oleh admin setelah transaksi diverifikasi. Pengiriman langsung dari halaman ini dinonaktifkan untuk mencegah spam.</p></div>
+    <div class="rs-flip-face rs-flip-back" aria-hidden="true"><span>KLIK LAGI BRAY INI KOSONG</span></div>
+   </div>
+  </div>
+  <div class="rs-testimonial-tabs" role="tablist" aria-label="Jenis testimoni">
+    <button class="rs-testimonial-tab is-active" id="rsDirectTab" type="button" role="tab" aria-selected="true" aria-controls="rsDirectPanel" tabindex="0">TESTIMONI DIRECT</button>
+    <span class="rs-testimonial-tabs__separator" aria-hidden="true">|</span>
+    <button class="rs-testimonial-tab" id="rsRekberTab" type="button" role="tab" aria-selected="false" aria-controls="rsRekberPanel" tabindex="-1">TESTIMONI REKBER</button>
+  </div>
+  <section class="rs-testimonial-tabpanel" id="rsDirectPanel" role="tabpanel" aria-labelledby="rsDirectTab" tabindex="0">
+    <div id="rsTestimonialsList" class="rs-direct-gallery"></div>
+    <section class="rs-testimonial-group" aria-labelledby="rsDirectTitle" hidden><div class="rs-testimonial-group__head"><div><div class="eyebrow">TRANSAKSI LANGSUNG</div><h3 id="rsDirectTitle">TESTIMONI DIRECT TERBARU</h3></div><p id="rsDirectStatus" role="status" aria-live="polite">Memuat testimoni…</p></div><div class="rs-testimonial-data-grid" id="rsDirectTestimonialsList"></div></section>
+  </section>
+  <section class="rs-testimonial-tabpanel" id="rsRekberPanel" role="tabpanel" aria-labelledby="rsRekberTab" tabindex="0" hidden>
+    <section class="rs-testimonial-group" aria-labelledby="rsRekberTitle"><div class="rs-testimonial-group__head"><div><div class="eyebrow">TRANSAKSI MELALUI REKBER</div><h3 id="rsRekberTitle">TESTIMONI REKBER</h3></div><p id="rsRekberStatus" role="status" aria-live="polite">Memuat testimoni…</p></div><div class="rs-testimonial-data-grid" id="rsRekberTestimonialsList"></div></section>
+  </section>
+</section>
+<section class="page hidden rs-feature-page rs-testimony-editor" id="editorPage" aria-labelledby="rsEditorTitle">
+  <div class="hero"><div class="eyebrow">Local Photo Studio</div><h2 id="rsEditorTitle">EDIT TESTIMONI</h2><p>Gabungkan foto langsung di perangkat ini. Foto tidak dikirim ke server dan hasilnya bukan testimoni resmi terverifikasi.</p></div>
+  <div class="rs-editor-layout">
+    <div class="rs-editor-preview-panel">
+      <div class="rs-editor-toolbar"><label class="rs-editor-field">TEMPLATE<select id="rsEditorTemplate"></select></label><button class="rs-editor-icon" id="rsEditorFavorite" type="button" aria-pressed="false">☆ Favorit</button><button class="rs-editor-icon" id="rsEditorFullscreen" type="button">Layar penuh</button></div><div class="rs-editor-template-cards" id="rsEditorTemplateCards" aria-label="Preview template"></div>
+      <div class="rs-editor-canvas-wrap" id="rsEditorCanvasWrap"><canvas id="rsEditorCanvas" aria-label="Preview desain testimoni"></canvas><div id="rsEditorDropHint">Pilih atau jatuhkan foto di slot</div></div>
+      <div class="rs-editor-actions"><button class="rs-editor-button" id="rsEditorBeforeAfter" type="button">Lihat foto asli</button><button class="rs-editor-button" id="rsEditorUndo" type="button" disabled>Undo</button><button class="rs-editor-button" id="rsEditorRedo" type="button" disabled>Redo</button><button class="rs-editor-button danger" id="rsEditorReset" type="button">Reset</button></div>
+      <div class="rs-editor-export"><label class="rs-editor-field">NAMA FILE<input id="rsEditorFilename" maxlength="70" value="RasyaStore-Testimony"></label><label class="rs-editor-field">FORMAT<select id="rsEditorFormat"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option></select></label><label class="rs-editor-field" id="rsEditorQualityField">KUALITAS JPG<input id="rsEditorQuality" type="range" min="60" max="100" value="92"></label><button class="rs-editor-button primary" id="rsEditorDownload" type="button">Unduh gambar</button></div>
+      <p class="rs-editor-status" id="rsEditorStatus" role="status" aria-live="polite">Pilih template lalu isi semua slot.</p>
+    </div>
+    <aside class="rs-editor-controls">
+      <section class="rs-editor-card"><h3>1. Foto</h3><p>JPG, PNG, atau WEBP · maksimal 12 MB per foto.</p><label class="rs-editor-upload">Pilih beberapa foto<input id="rsEditorFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple></label><div id="rsEditorSlots"></div><button class="rs-editor-button" id="rsEditorRemovePhoto" type="button">Hapus foto slot aktif</button></section>
+      <section class="rs-editor-card"><h3>2. Atur foto aktif</h3><div class="rs-editor-control-grid"><button class="rs-editor-button" data-edit="zoomOut" type="button">− Kecilkan</button><button class="rs-editor-button" data-edit="zoomIn" type="button">+ Besarkan</button><button class="rs-editor-button" data-edit="rotate" type="button">Putar 90°</button><button class="rs-editor-button" data-edit="resetSlot" type="button">Reset posisi</button></div><div class="rs-editor-fit-controls" id="rsEditorFitControls" hidden><label class="rs-editor-field">MODE FOTO FUTURISTIC<select id="rsEditorImageFit"><option value="contain">Utuh · tanpa crop</option><option value="cover">Isi frame · crop</option><option value="free">Bebas · atur rasio</option></select></label><label class="rs-editor-field">LEBAR FOTO <output id="rsEditorScaleXValue">100%</output><input id="rsEditorScaleX" type="range" min="25" max="175" value="100"></label><label class="rs-editor-field">TINGGI FOTO <output id="rsEditorScaleYValue">100%</output><input id="rsEditorScaleY" type="range" min="25" max="175" value="100"></label></div><p>Geser foto untuk mengatur posisi. Di template Futuristic, pilih “Utuh” agar tidak terpotong atau “Bebas” untuk mengatur lebar dan tinggi secara terpisah.</p></section>
+      <section class="rs-editor-card"><h3>3. Gaya template</h3><label class="rs-editor-field">LATAR<select id="rsEditorBackground"><option value="#07111f">Navy</option><option value="#080a0f">Hitam</option><option value="#102138">Biru</option><option value="#f1f5f9">Terang</option></select></label><label class="rs-editor-field">JARAK FOTO<input id="rsEditorGap" type="range" min="12" max="48" value="24"></label><label class="rs-editor-field">SUDUT FOTO<input id="rsEditorRadius" type="range" min="0" max="36" value="18"></label><label class="rs-editor-check"><input id="rsEditorWatermark" type="checkbox" checked> Watermark RASYA STUR (terkunci)</label></section>
+      <section class="rs-editor-card"><h3>Draft di perangkat</h3><p>Draft menggunakan IndexedDB browser ini.</p><div class="rs-editor-control-grid"><button class="rs-editor-button" id="rsEditorResume" type="button">Pulihkan draft</button><button class="rs-editor-button danger" id="rsEditorDeleteDraft" type="button">Hapus draft</button></div></section>
+      <details class="rs-editor-card"><summary>Panduan singkat</summary><ol><li>Pilih template dua atau tiga foto.</li><li>Isi slot satu per satu atau pilih beberapa foto.</li><li>Pilih slot lalu geser, zoom, atau putar fotonya.</li><li>Periksa preview, lalu unduh PNG atau JPG.</li></ol></details>
+    </aside>
+  </div>
+  <button class="btn secondary" data-go="testimonials" type="button">KEMBALI KE TESTIMONI</button>
+</section>
+<dialog id="rsTestimonialDetailDialog" class="rs-testimonial-dialog" aria-labelledby="rsTestimonialDetailHeading"><button class="rs-testimonial-dialog__close" data-close-testimonial type="button" aria-label="Tutup">×</button><h3 id="rsTestimonialDetailHeading" data-testimonial-detail-title></h3><p data-testimonial-detail-meta></p><p data-testimonial-detail-content></p><div class="rs-testimonial-entry__photos" data-testimonial-detail-photos></div></dialog>
+<dialog id="rsTestimonialImageDialog" class="rs-testimonial-lightbox" aria-label="Pratinjau foto testimoni"><button class="rs-testimonial-lightbox__close" data-close-testimonial type="button" aria-label="Tutup">×</button><img alt=""></dialog><div id="rsTestimonialViewer" class="rs-testimonial-viewer" role="dialog" aria-modal="true" aria-label="Foto testimoni" aria-hidden="true" tabindex="-1" inert>
+  <button class="rs-testimonial-viewer__close" type="button" data-rs-viewer="close" aria-label="Tutup foto">×</button>
+  <img id="rsTestimonialViewerImage" class="rs-testimonial-viewer__image" alt="">
+  <div class="rs-testimonial-viewer__controls" role="group" aria-label="Kontrol foto">
+    <button type="button" data-rs-viewer="zoom-out" aria-label="Perkecil foto">−</button>
+    <button type="button" data-rs-viewer="reset" aria-label="Reset zoom">Reset</button>
+    <button type="button" data-rs-viewer="zoom-in" aria-label="Perbesar foto">+</button>
+    <button type="button" data-rs-viewer="fullscreen" aria-label="Layar penuh">⛶</button>
+  </div>
+</div>
+<section class="page hidden rs-feature-page" id="helpPage">
+  <div class="hero"><div class="eyebrow">Customer Support</div><h2>PUSAT BANTUAN</h2><p>Panduan singkat untuk menggunakan layanan website.</p></div>
+  <div class="rs-help-tools"><label for="rsHelpSearch">CARI PERTANYAAN</label><input id="rsHelpSearch" type="search" placeholder="Ketik kata kunci, misalnya pembayaran..." autocomplete="off"><p id="rsHelpSearchState" class="rs-subtle" aria-live="polite">Pilih pertanyaan untuk membuka jawaban.</p></div>
+  <div id="rsHelpList" class="rs-faq">
+    <details open><summary>Bagaimana cara melakukan pembayaran?</summary><p>Buka menu Pembayaran, pilih metode pembayaran yang tersedia, lalu ikuti informasi yang tertera.</p></details>
+    <details><summary>Bagaimana cara konfirmasi pembayaran?</summary><p>Lengkapi formulir konfirmasi, pilih foto bukti transfer, lalu tekan tombol menuju admin. Setelah WhatsApp terbuka, lampirkan foto bukti secara manual dan kirim pesan.</p></details>
+    <details><summary>Apakah foto bukti otomatis terkirim ke WhatsApp?</summary><p>Tidak. Website ini membuka WhatsApp dengan pesan yang sudah disiapkan. Foto yang dipilih tetap harus dilampirkan sendiri di chat WhatsApp.</p></details>
+    <details><summary>Bagaimana cara bergabung ke grup?</summary><p>Buka menu Grup, pilih grup atau saluran yang diinginkan, lalu tekan tombol untuk membuka tautan WhatsApp.</p></details>
+    <details><summary>Apakah status pembayaran langsung berubah di website?</summary><p>Tidak. Website statis ini tidak terhubung ke sistem verifikasi pembayaran. Admin akan mengonfirmasi status melalui WhatsApp.</p></details>
+  </div>
+  <a class="btn rs-help-contact" id="rsHelpAdmin" href="#" target="_blank" rel="noopener noreferrer">HUBUNGI ADMIN WHATSAPP</a>
+  <button class="btn secondary rs-help-back" data-go="home" type="button">← KEMBALI</button>
+</section>
+<section class="page hidden rs-feature-page" id="announcementsPage">
+  <div class="hero"><div class="eyebrow">Official Update</div><h2>PAPAN PENGUMUMAN</h2><p>Informasi dan pembaruan resmi RASYA STUR.</p></div>
+  <div id="rsAnnouncementsList"></div>
+  <button class="btn secondary" data-go="home" type="button">← KEMBALI</button>
+</section>
+<section class="page hidden rs-feature-page rs-social-page" id="socialDownloaderPage" aria-labelledby="rsSocialTitle">
+  <header class="rs-social-header"><div><div class="eyebrow">DIGITAL MEDIA TOOLS</div><h2 id="rsSocialTitle">SOCIAL DOWNLOADER</h2><p>Unduh media publik yang memang menjadi hak Anda atau yang telah diizinkan pemiliknya.</p></div><button class="btn secondary" type="button" data-go="home">KEMBALI</button></header>
+  <div class="rs-social-platforms" role="group" aria-label="Pilih platform">
+    <button class="rs-social-platform is-selected" type="button" data-social-platform="tiktok" aria-pressed="true"><img class="rs-social-platform__logo" src="assets/social-platforms/tiktok.svg" alt=""><span>TikTok</span></button>
+    <button class="rs-social-platform" type="button" data-social-platform="instagram" aria-pressed="false"><img class="rs-social-platform__logo" src="assets/social-platforms/instagram.svg" alt=""><span>Instagram</span></button>
+    <button class="rs-social-platform" type="button" data-social-platform="facebook" aria-pressed="false"><img class="rs-social-platform__logo" src="assets/social-platforms/facebook.svg" alt=""><span>Facebook</span></button>
+    <button class="rs-social-platform" type="button" data-social-platform="pinterest" aria-pressed="false"><img class="rs-social-platform__logo" src="assets/social-platforms/pinterest.svg" alt=""><span>Pinterest</span></button>
+  </div>
+  <form class="rs-social-form" id="rsSocialForm" novalidate>
+    <label for="rsSocialUrl">URL POST PUBLIK</label>
+    <div class="rs-social-url-row"><input id="rsSocialUrl" type="url" inputmode="url" autocomplete="url" placeholder="Tempel tautan TikTok / Instagram / Facebook / Pinterest" maxlength="2048" required><button class="btn secondary" id="rsSocialPaste" type="button">TEMPEL</button><button class="btn secondary" id="rsSocialClear" type="button">HAPUS</button></div>
+    <p class="rs-social-help">Konten privat, konten di balik login, dan konten tanpa izin tidak didukung.</p>
+    <button class="btn rs-social-analyze" type="submit" id="rsSocialAnalyze">ANALISIS TAUTAN</button>
+  </form>
+  <p class="rs-social-status" id="rsSocialStatus" role="status" aria-live="polite">Pilih platform lalu tempel tautan post publik.</p>
+  <section class="rs-social-result" id="rsSocialResult" aria-label="Hasil analisis" hidden></section>
+  <section class="rs-social-history-wrap"><div class="rs-social-history-heading"><div><div class="category">TERSIMPAN DI PERANGKAT INI</div><h3>RIWAYAT UNDUHAN</h3></div><button class="btn secondary" type="button" id="rsSocialClearHistory">HAPUS RIWAYAT</button></div><div class="rs-social-history" id="rsSocialHistory"><p class="rs-social-empty">Belum ada riwayat.</p></div></section>
+  <p class="rs-social-disclaimer">Gunakan hanya untuk media yang Anda miliki atau mendapat izin untuk mengunduhnya. Ketersediaan mengikuti kebijakan platform dan penyedia API.</p>
+</section><div class="wrap">© <span id="year"></span> RASYA STUR · Official Website</div></footer></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal hidden" id="qrisModal" role="dialog" aria-modal="true" aria-label="QRIS diperbesar"><button class="close" id="closeModal" aria-label="Tutup">×</button><img id="modalQris" alt="QRIS All Pay diperbesar"></div>
+<!-- 3. CSS STYLE berada di bagian style -->
+<!-- 4. JAVASCRIPT FUNCTION -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- RasyaStore WEB 1.0.5: Supabase client configuration + live data bridge -->
+
+<div id="rsCloudStatus" data-state="checking" role="status" aria-live="polite"><span class="dot"></span><span id="rsCloudStatusText">Menghubungkan cloud…</span></div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-client.js?v=20261202-db-reconcile"></script>
+<script src="script.js?v=20261202-cod-motor-text-v4"></script>
+<script src="catalog.js?v=20261129-catalog"></script>
+<script src="testimonials.js?v=20261202-db-reconcile"></script>
+<script src="store-content.js?v=20261129-content"></script>
+<script src="scroll-effects.js"></script>
+<script src="social-downloader.js?v=20261202-social-v2"></script>
+<script src="testimony-editor.js?v=20261124-template-state" defer></script>
+<script src="prank/login-admin.js?v=20261130-1" defer></script>
+</body></html>

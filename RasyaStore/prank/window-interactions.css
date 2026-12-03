@@ -1,0 +1,6 @@
+.window-controls{display:flex;align-items:center;gap:14px;color:#91a0b4;letter-spacing:0}
+.window-close{display:grid;width:30px;height:28px;place-items:center;padding:0;border:0;border-radius:5px;background:transparent;color:#aebdd1;font:inherit;font-size:17px;line-height:1;cursor:pointer;transition:background .15s,color .15s}
+.window-close:hover,.window-close:focus-visible{outline:none;background:#d83d50;color:#fff}
+.error-window.is-shaking{animation:window-shake .58s cubic-bezier(.36,.07,.19,.97) both}
+@keyframes window-shake{10%,90%{transform:translateX(-5px) rotate(-.35deg)}20%,80%{transform:translateX(8px) rotate(.45deg)}30%,50%,70%{transform:translateX(-11px) rotate(-.7deg)}40%,60%{transform:translateX(11px) rotate(.7deg)}100%{transform:translateX(0) rotate(0)}}
+@media(prefers-reduced-motion:reduce){.error-window.is-shaking{animation:none}}

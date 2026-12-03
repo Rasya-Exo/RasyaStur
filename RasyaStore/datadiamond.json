@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": 1,
+  "simulationOnly": true,
+  "checkedAt": "2026-12-01",
+  "currency": "IDR",
+  "notice": "TOP UP HALU SAJA. Paket dan harga untuk Free Fire serta Mobile Legends memakai acuan tersimpan; paket game lainnya adalah angka ilustrasi untuk top up halu, bukan harga resmi atau transaksi RASYA STUR.",
+  "games": [
+    {
+      "id": "free-fire",
+      "name": "Free Fire",
+      "initials": "FF",
+      "category": "Battle Royale",
+      "status": "active",
+      "featured": true,
+      "description": "Cek paket Diamond dan minta konfirmasi harga serta ketersediaan.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "User ID",
+          "hint": "Masukkan User ID Free Fire (8–11 digit)",
+          "min": 8,
+          "max": 11
+        }
+      ],
+      "currencyLabel": "Diamond"
+    },
+    {
+      "id": "mobile-legends",
+      "name": "Mobile Legends: Bang Bang",
+      "initials": "ML",
+      "category": "MOBA",
+      "status": "active",
+      "featured": true,
+      "description": "Pilih Diamond MLBB, lalu minta konfirmasi harga dan bonus.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "User ID",
+          "hint": "Contoh: 12345678",
+          "min": 5,
+          "max": 20
+        },
+        {
+          "key": "zoneId",
+          "label": "Zone ID",
+          "hint": "Contoh: 1234",
+          "min": 1,
+          "max": 8
+        }
+      ],
+      "currencyLabel": "Diamond"
+    },
+    {
+      "id": "pubg-mobile",
+      "name": "PUBG Mobile",
+      "initials": "PUBG",
+      "category": "Battle Royale",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket UC untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID PUBG Mobile",
+          "min": 6,
+          "max": 20,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "UC"
+    },
+    {
+      "id": "honor-of-kings",
+      "name": "Honor of Kings",
+      "initials": "HOK",
+      "category": "MOBA",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Tokens untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID Honor of Kings",
+          "min": 6,
+          "max": 20,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Tokens"
+    },
+    {
+      "id": "genshin-impact",
+      "name": "Genshin Impact",
+      "initials": "GI",
+      "category": "RPG",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Genesis Crystals untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "UID",
+          "hint": "Masukkan UID Genshin Impact",
+          "min": 9,
+          "max": 12,
+          "format": "number"
+        },
+        {
+          "key": "serverId",
+          "label": "Server",
+          "hint": "Contoh: Asia, America, Europe, TW/HK/MO",
+          "min": 2,
+          "max": 12,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "Genesis Crystals"
+    },
+    {
+      "id": "call-of-duty-mobile",
+      "name": "Call of Duty Mobile",
+      "initials": "CODM",
+      "category": "FPS",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket CP untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID COD Mobile",
+          "min": 8,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "CP"
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "initials": "RBX",
+      "category": "Sandbox",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Robux untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "User ID",
+          "hint": "Masukkan User ID Roblox",
+          "min": 1,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Robux"
+    },
+    {
+      "id": "valorant",
+      "name": "Valorant",
+      "initials": "VAL",
+      "category": "FPS",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket VP untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "riotId",
+          "label": "Riot ID",
+          "hint": "Masukkan Riot ID",
+          "min": 3,
+          "max": 20,
+          "format": "text"
+        },
+        {
+          "key": "tagline",
+          "label": "Tagline",
+          "hint": "Masukkan tagline tanpa #",
+          "min": 2,
+          "max": 8,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "VP"
+    },
+    {
+      "id": "arena-breakout",
+      "name": "Arena Breakout",
+      "initials": "AB",
+      "category": "FPS",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Bonds untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID Arena Breakout",
+          "min": 6,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Bonds"
+    },
+    {
+      "id": "undawn",
+      "name": "Undawn",
+      "initials": "UND",
+      "category": "Survival",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket RC untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID Undawn",
+          "min": 6,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "RC"
+    },
+    {
+      "id": "wild-rift",
+      "name": "League of Legends: Wild Rift",
+      "initials": "WR",
+      "category": "MOBA",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Wild Cores untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Riot ID",
+          "hint": "Masukkan Riot ID / Player ID",
+          "min": 4,
+          "max": 24,
+          "format": "text"
+        },
+        {
+          "key": "region",
+          "label": "Region",
+          "hint": "Contoh: SEA",
+          "min": 2,
+          "max": 12,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "Wild Cores"
+    },
+    {
+      "id": "clash-of-clans",
+      "name": "Clash of Clans",
+      "initials": "COC",
+      "category": "Strategy",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Gems untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerTag",
+          "label": "Player Tag",
+          "hint": "Masukkan Player Tag, contoh #ABC123",
+          "min": 4,
+          "max": 16,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "Gems"
+    },
+    {
+      "id": "clash-royale",
+      "name": "Clash Royale",
+      "initials": "CR",
+      "category": "Strategy",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Gems untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerTag",
+          "label": "Player Tag",
+          "hint": "Masukkan Player Tag, contoh #ABC123",
+          "min": 4,
+          "max": 16,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "Gems"
+    },
+    {
+      "id": "sausage-man",
+      "name": "Sausage Man",
+      "initials": "SM",
+      "category": "Battle Royale",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Candy untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Character ID",
+          "hint": "Masukkan Character ID Sausage Man",
+          "min": 5,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Candy"
+    },
+    {
+      "id": "point-blank",
+      "name": "Point Blank",
+      "initials": "PB",
+      "category": "FPS",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket PB Cash untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "ID Zepetto / Username PB",
+          "hint": "Masukkan ID Zepetto atau username",
+          "min": 3,
+          "max": 24,
+          "format": "text"
+        }
+      ],
+      "currencyLabel": "PB Cash"
+    },
+    {
+      "id": "stumble-guys",
+      "name": "Stumble Guys",
+      "initials": "SG",
+      "category": "Party",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Gems untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID Stumble Guys",
+          "min": 5,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Gems"
+    },
+    {
+      "id": "blood-strike",
+      "name": "Blood Strike",
+      "initials": "BS",
+      "category": "Battle Royale",
+      "status": "active",
+      "featured": false,
+      "description": "Pilih paket Gold untuk melanjutkan checkout top up halu.",
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "Player ID",
+          "hint": "Masukkan Player ID Blood Strike",
+          "min": 5,
+          "max": 24,
+          "format": "number"
+        }
+      ],
+      "currencyLabel": "Gold"
+    }
+  ],
+  "products": {
+    "free-fire": [
+      {
+        "id": "ff-5",
+        "amount": 5,
+        "salePrice": 901,
+        "available": true
+      },
+      {
+        "id": "ff-12",
+        "amount": 12,
+        "salePrice": 1802,
+        "available": true
+      },
+      {
+        "id": "ff-50",
+        "amount": 50,
+        "salePrice": 7207,
+        "available": true
+      },
+      {
+        "id": "ff-70",
+        "amount": 70,
+        "salePrice": 9009,
+        "available": true
+      },
+      {
+        "id": "ff-140",
+        "amount": 140,
+        "salePrice": 18018,
+        "available": true
+      },
+      {
+        "id": "ff-355",
+        "amount": 355,
+        "salePrice": 45045,
+        "available": true
+      },
+      {
+        "id": "ff-720",
+        "amount": 720,
+        "salePrice": 90090,
+        "available": true
+      },
+      {
+        "id": "ff-1450",
+        "amount": 1450,
+        "salePrice": 180180,
+        "available": true
+      },
+      {
+        "id": "ff-2180",
+        "amount": 2180,
+        "salePrice": 270270,
+        "available": true
+      },
+      {
+        "id": "ff-3640",
+        "amount": 3640,
+        "salePrice": 450450,
+        "available": true
+      },
+      {
+        "id": "ff-7290",
+        "amount": 7290,
+        "salePrice": 900901,
+        "available": true
+      },
+      {
+        "id": "ff-36500",
+        "amount": 36500,
+        "salePrice": 4504505,
+        "available": true
+      },
+      {
+        "id": "ff-73100",
+        "amount": 73100,
+        "salePrice": 9009009,
+        "available": true
+      }
+    ],
+    "mobile-legends": [
+      {
+        "id": "ml-5",
+        "amount": 5,
+        "salePrice": 1687,
+        "available": true,
+        "base": 5,
+        "bonus": 0
+      },
+      {
+        "id": "ml-12",
+        "amount": 12,
+        "salePrice": 3823,
+        "available": true,
+        "base": 11,
+        "bonus": 1
+      },
+      {
+        "id": "ml-19",
+        "amount": 19,
+        "salePrice": 6006,
+        "available": true,
+        "base": 17,
+        "bonus": 2
+      },
+      {
+        "id": "ml-28",
+        "amount": 28,
+        "salePrice": 8736,
+        "available": true,
+        "base": 25,
+        "bonus": 3
+      },
+      {
+        "id": "ml-44",
+        "amount": 44,
+        "salePrice": 13105,
+        "available": true,
+        "base": 40,
+        "bonus": 4
+      },
+      {
+        "id": "ml-59",
+        "amount": 59,
+        "salePrice": 17472,
+        "available": true,
+        "base": 53,
+        "bonus": 6
+      },
+      {
+        "id": "ml-85",
+        "amount": 85,
+        "salePrice": 25116,
+        "available": true,
+        "base": 77,
+        "bonus": 8
+      },
+      {
+        "id": "ml-170",
+        "amount": 170,
+        "salePrice": 50232,
+        "available": true,
+        "base": 154,
+        "bonus": 16
+      },
+      {
+        "id": "ml-240",
+        "amount": 240,
+        "salePrice": 70980,
+        "available": true,
+        "base": 217,
+        "bonus": 23
+      },
+      {
+        "id": "ml-296",
+        "amount": 296,
+        "salePrice": 87360,
+        "available": true,
+        "base": 256,
+        "bonus": 40
+      },
+      {
+        "id": "ml-408",
+        "amount": 408,
+        "salePrice": 120121,
+        "available": true,
+        "base": 367,
+        "bonus": 41
+      },
+      {
+        "id": "ml-568",
+        "amount": 568,
+        "salePrice": 163800,
+        "available": true,
+        "base": 503,
+        "bonus": 65
+      },
+      {
+        "id": "ml-875",
+        "amount": 875,
+        "salePrice": 251160,
+        "available": true,
+        "base": 774,
+        "bonus": 101
+      },
+      {
+        "id": "ml-2010",
+        "amount": 2010,
+        "salePrice": 546000,
+        "available": true,
+        "base": 1708,
+        "bonus": 302
+      },
+      {
+        "id": "ml-4830",
+        "amount": 4830,
+        "salePrice": 1310400,
+        "available": true,
+        "base": 4003,
+        "bonus": 827
+      }
+    ],
+    "pubg-mobile": [
+      {
+        "id": "pubg-mobile-1",
+        "amount": 60,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "pubg-mobile-2",
+        "amount": 325,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "pubg-mobile-3",
+        "amount": 660,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "pubg-mobile-4",
+        "amount": 1800,
+        "salePrice": 380000,
+        "available": true
+      },
+      {
+        "id": "pubg-mobile-5",
+        "amount": 3850,
+        "salePrice": 760000,
+        "available": true
+      }
+    ],
+    "honor-of-kings": [
+      {
+        "id": "honor-of-kings-1",
+        "amount": 80,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "honor-of-kings-2",
+        "amount": 240,
+        "salePrice": 45000,
+        "available": true
+      },
+      {
+        "id": "honor-of-kings-3",
+        "amount": 400,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "honor-of-kings-4",
+        "amount": 800,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "honor-of-kings-5",
+        "amount": 1200,
+        "salePrice": 225000,
+        "available": true
+      }
+    ],
+    "genshin-impact": [
+      {
+        "id": "genshin-impact-1",
+        "amount": 60,
+        "salePrice": 16000,
+        "available": true
+      },
+      {
+        "id": "genshin-impact-2",
+        "amount": 330,
+        "salePrice": 79000,
+        "available": true,
+        "base": 300,
+        "bonus": 30
+      },
+      {
+        "id": "genshin-impact-3",
+        "amount": 1090,
+        "salePrice": 239000,
+        "available": true,
+        "base": 980,
+        "bonus": 110
+      },
+      {
+        "id": "genshin-impact-4",
+        "amount": 2240,
+        "salePrice": 479000,
+        "available": true,
+        "base": 1980,
+        "bonus": 260
+      },
+      {
+        "id": "genshin-impact-5",
+        "amount": 3880,
+        "salePrice": 799000,
+        "available": true,
+        "base": 3280,
+        "bonus": 600
+      },
+      {
+        "id": "genshin-impact-6",
+        "amount": 8080,
+        "salePrice": 1599000,
+        "available": true,
+        "base": 6480,
+        "bonus": 1600
+      }
+    ],
+    "call-of-duty-mobile": [
+      {
+        "id": "call-of-duty-mobile-1",
+        "amount": 31,
+        "salePrice": 5000,
+        "available": true
+      },
+      {
+        "id": "call-of-duty-mobile-2",
+        "amount": 62,
+        "salePrice": 10000,
+        "available": true
+      },
+      {
+        "id": "call-of-duty-mobile-3",
+        "amount": 127,
+        "salePrice": 20000,
+        "available": true
+      },
+      {
+        "id": "call-of-duty-mobile-4",
+        "amount": 320,
+        "salePrice": 50000,
+        "available": true
+      },
+      {
+        "id": "call-of-duty-mobile-5",
+        "amount": 645,
+        "salePrice": 100000,
+        "available": true
+      },
+      {
+        "id": "call-of-duty-mobile-6",
+        "amount": 1300,
+        "salePrice": 200000,
+        "available": true
+      }
+    ],
+    "roblox": [
+      {
+        "id": "roblox-1",
+        "amount": 80,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "roblox-2",
+        "amount": 400,
+        "salePrice": 65000,
+        "available": true
+      },
+      {
+        "id": "roblox-3",
+        "amount": 800,
+        "salePrice": 129000,
+        "available": true
+      },
+      {
+        "id": "roblox-4",
+        "amount": 1700,
+        "salePrice": 259000,
+        "available": true
+      },
+      {
+        "id": "roblox-5",
+        "amount": 4500,
+        "salePrice": 649000,
+        "available": true
+      },
+      {
+        "id": "roblox-6",
+        "amount": 10000,
+        "salePrice": 1299000,
+        "available": true
+      }
+    ],
+    "valorant": [
+      {
+        "id": "valorant-1",
+        "amount": 125,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "valorant-2",
+        "amount": 420,
+        "salePrice": 50000,
+        "available": true
+      },
+      {
+        "id": "valorant-3",
+        "amount": 700,
+        "salePrice": 80000,
+        "available": true
+      },
+      {
+        "id": "valorant-4",
+        "amount": 1375,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "valorant-5",
+        "amount": 2400,
+        "salePrice": 250000,
+        "available": true
+      },
+      {
+        "id": "valorant-6",
+        "amount": 4000,
+        "salePrice": 400000,
+        "available": true
+      }
+    ],
+    "arena-breakout": [
+      {
+        "id": "arena-breakout-1",
+        "amount": 60,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "arena-breakout-2",
+        "amount": 310,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "arena-breakout-3",
+        "amount": 630,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "arena-breakout-4",
+        "amount": 1580,
+        "salePrice": 350000,
+        "available": true
+      },
+      {
+        "id": "arena-breakout-5",
+        "amount": 3200,
+        "salePrice": 700000,
+        "available": true
+      }
+    ],
+    "undawn": [
+      {
+        "id": "undawn-1",
+        "amount": 60,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "undawn-2",
+        "amount": 300,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "undawn-3",
+        "amount": 680,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "undawn-4",
+        "amount": 1280,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "undawn-5",
+        "amount": 3280,
+        "salePrice": 750000,
+        "available": true
+      },
+      {
+        "id": "undawn-6",
+        "amount": 6480,
+        "salePrice": 1499000,
+        "available": true
+      }
+    ],
+    "wild-rift": [
+      {
+        "id": "wild-rift-1",
+        "amount": 425,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "wild-rift-2",
+        "amount": 1000,
+        "salePrice": 175000,
+        "available": true
+      },
+      {
+        "id": "wild-rift-3",
+        "amount": 1850,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "wild-rift-4",
+        "amount": 3275,
+        "salePrice": 500000,
+        "available": true
+      },
+      {
+        "id": "wild-rift-5",
+        "amount": 4800,
+        "salePrice": 750000,
+        "available": true
+      }
+    ],
+    "clash-of-clans": [
+      {
+        "id": "clash-of-clans-1",
+        "amount": 80,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "clash-of-clans-2",
+        "amount": 500,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "clash-of-clans-3",
+        "amount": 1200,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "clash-of-clans-4",
+        "amount": 2500,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "clash-of-clans-5",
+        "amount": 6500,
+        "salePrice": 750000,
+        "available": true
+      },
+      {
+        "id": "clash-of-clans-6",
+        "amount": 14000,
+        "salePrice": 1499000,
+        "available": true
+      }
+    ],
+    "clash-royale": [
+      {
+        "id": "clash-royale-1",
+        "amount": 80,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "clash-royale-2",
+        "amount": 500,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "clash-royale-3",
+        "amount": 1200,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "clash-royale-4",
+        "amount": 2500,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "clash-royale-5",
+        "amount": 6500,
+        "salePrice": 750000,
+        "available": true
+      },
+      {
+        "id": "clash-royale-6",
+        "amount": 14000,
+        "salePrice": 1499000,
+        "available": true
+      }
+    ],
+    "sausage-man": [
+      {
+        "id": "sausage-man-1",
+        "amount": 60,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "sausage-man-2",
+        "amount": 300,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "sausage-man-3",
+        "amount": 680,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "sausage-man-4",
+        "amount": 1280,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "sausage-man-5",
+        "amount": 3280,
+        "salePrice": 750000,
+        "available": true
+      },
+      {
+        "id": "sausage-man-6",
+        "amount": 6480,
+        "salePrice": 1499000,
+        "available": true
+      }
+    ],
+    "point-blank": [
+      {
+        "id": "point-blank-1",
+        "amount": 1200,
+        "salePrice": 10000,
+        "available": true
+      },
+      {
+        "id": "point-blank-2",
+        "amount": 2400,
+        "salePrice": 20000,
+        "available": true
+      },
+      {
+        "id": "point-blank-3",
+        "amount": 6000,
+        "salePrice": 50000,
+        "available": true
+      },
+      {
+        "id": "point-blank-4",
+        "amount": 12000,
+        "salePrice": 100000,
+        "available": true
+      },
+      {
+        "id": "point-blank-5",
+        "amount": 24000,
+        "salePrice": 200000,
+        "available": true
+      },
+      {
+        "id": "point-blank-6",
+        "amount": 36000,
+        "salePrice": 300000,
+        "available": true
+      }
+    ],
+    "stumble-guys": [
+      {
+        "id": "stumble-guys-1",
+        "amount": 250,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "stumble-guys-2",
+        "amount": 800,
+        "salePrice": 45000,
+        "available": true
+      },
+      {
+        "id": "stumble-guys-3",
+        "amount": 1600,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "stumble-guys-4",
+        "amount": 5000,
+        "salePrice": 225000,
+        "available": true
+      },
+      {
+        "id": "stumble-guys-5",
+        "amount": 13500,
+        "salePrice": 500000,
+        "available": true
+      }
+    ],
+    "blood-strike": [
+      {
+        "id": "blood-strike-1",
+        "amount": 60,
+        "salePrice": 15000,
+        "available": true
+      },
+      {
+        "id": "blood-strike-2",
+        "amount": 300,
+        "salePrice": 75000,
+        "available": true
+      },
+      {
+        "id": "blood-strike-3",
+        "amount": 680,
+        "salePrice": 150000,
+        "available": true
+      },
+      {
+        "id": "blood-strike-4",
+        "amount": 1280,
+        "salePrice": 300000,
+        "available": true
+      },
+      {
+        "id": "blood-strike-5",
+        "amount": 3280,
+        "salePrice": 750000,
+        "available": true
+      },
+      {
+        "id": "blood-strike-6",
+        "amount": 6480,
+        "salePrice": 1499000,
+        "available": true
+      }
+    ]
+  },
+  "paymentMethods": [
+    {
+      "id": "qris",
+      "name": "QRIS",
+      "enabled": false
+    },
+    {
+      "id": "dana",
+      "name": "DANA",
+      "enabled": false
+    },
+    {
+      "id": "shopeepay",
+      "name": "ShopeePay",
+      "enabled": false
+    }
+  ],
+  "pricingReference": {
+    "provider": "Codashop Indonesia",
+    "priceType": "Harga Dari untuk top up halu",
+    "checkedAt": "2026-12-01",
+    "urls": {
+      "free-fire": "https://www.codashop.com/id-id/free-fire",
+      "mobile-legends": "https://www.codashop.com/id-id/mobile-legends-bang-bang"
+    }
+  }
+}

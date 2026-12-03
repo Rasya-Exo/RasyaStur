@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <title>RASYA STUR - GAME TOP UP</title>
+  <link rel="stylesheet" href="styletopup.css?v=20261202-package-flip-v11">
+  <script src="peringatan.js?v=20261202-flow-v2" defer></script>
+  <script src="topup.js?v=20261202-buyer-ux-v10" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Kembali ke RASYA STUR"><span class="brand-mark" aria-hidden="true"><img src="assets/pribadi/rasya-stur-royal-emblem.png" alt=""></span><span class="brand-name">RASYA <b>STUR</b><small>GAME TOP UP</small></span></a>
+    <div class="topbar-actions"><span class="demo-chip"><span class="demo-dot"></span> TOP UP HALU</span><a class="back-link" href="index.html">KEMBALI KE RASYA STUR</a></div>
+  </header>
+  <main class="page-shell catalog-page">
+    <section class="intro-panel catalog-hero" aria-labelledby="pageTitle">
+      <div class="intro-copy">
+        <p class="eyebrow">RASYA STUR <span class="eyebrow-divider">/</span> GAME TOP UP</p>
+        <h1 id="pageTitle">TOP UP GAME<br><span>PILIH GAME-MU.</span></h1>
+        <p class="intro-description">Pilih game untuk melihat nominal dan harga top up halu. Harga mengikuti acuan Codashop yang dapat berubah.</p>
+        <div class="trust-row"><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.8-2.8 8-7 10-4.2-2-7-5.2-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><span>Top up halu, tidak ada transaksi sungguhan</span></div>
+      </div>
+      <div class="intro-art"><div class="art-orbit art-orbit-one" aria-hidden="true"></div><div class="art-orbit art-orbit-two" aria-hidden="true"></div><img class="topup-diamond-art" src="assets/pribadi/rasya-stur-royal-emblem.png" alt="Emblem royal futuristik RASYA STUR"></div>
+      <div class="intro-corner" aria-hidden="true"></div>
+    </section>
+    <section class="content-section" id="games" aria-labelledby="gamesHeading">
+      <div class="section-heading"><div><p class="eyebrow">PILIH PRODUK</p><h2 id="gamesHeading">GAME YANG TERSEDIA</h2></div><span class="section-note">Game lain menyusul</span></div>
+      <div class="catalog-welcome" aria-live="polite"><span class="catalog-welcome-kicker">BUYER SPACE</span><strong id="catalogBuyerWelcome">SELAMAT DATANG, RasyaStore</strong><small>Pilih game favoritmu dan lihat paket yang tersedia.</small></div>
+      <div class="game-tools"><label class="game-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="gameSearch" type="search" autocomplete="off" placeholder="Cari nama atau kategori game..." aria-label="Cari game"></label><div class="game-filters" role="group" aria-label="Filter katalog game"><button class="filter-chip is-active" type="button" data-game-filter="all" aria-pressed="true">SEMUA GAME</button><button class="filter-chip" type="button" data-game-filter="popular" aria-pressed="false">POPULER</button></div></div>
+      <div class="load-state" id="catalogLoading" role="status">Memuat katalog game...</div><div class="game-grid" id="gameGrid" aria-live="polite"></div><p class="empty-message game-empty" id="gameEmpty" hidden>Game tidak ditemukan. Coba kata pencarian lain.</p>
+    </section>
+    <section class="catalog-note"><span class="help-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.4 1.6c-1.1 1.1-2 1.4-2 3"/><path d="M12 17.5h.01"/></svg></span><div><strong>Harga top up halu</strong><p>Free Fire dan Mobile Legends memakai acuan harga tersimpan. Game lain memakai nominal ilustrasi untuk top up halu, bukan harga resmi.</p></div></section>
+    <footer class="page-footer"><a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="assets/pribadi/rasya-stur-royal-emblem.png" alt=""></span><span>RASYA STUR<small>GAME TOP UP - HALU</small></span></a><a href="index.html">Kembali ke RASYA STUR</a><span>&copy; <span id="footerYear"></span> RASYA STUR</span></footer>
+  </main>
+  <div class="notice-toast" id="noticeToast" role="status" aria-live="polite"></div>
+</body>
+</html>

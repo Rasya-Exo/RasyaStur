@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#080a0f">
+ <title>Login Admin | RasyaStore</title>
+ <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+ <main class="auth-shell">
+  <a class="brand" href="index.html" aria-label="Kembali ke RasyaStore"><span class="brand-mark">R</span><span>RASYA<span class="brand-light">STORE</span><small>ADMIN ACCESS</small></span></a>
+  <section class="auth-card" aria-labelledby="authTitle">
+   <p class="eyebrow">PANEL ADMIN</p>
+   <h1 id="authTitle">Masuk ke dashboard</h1>
+   <p class="muted">Gunakan akun admin yang terdaftar di Supabase.</p>
+   <form id="adminLoginForm" novalidate>
+    <label for="adminUsername">Username</label>
+    <input id="adminUsername" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64">
+    <label for="adminPassword">Password</label>
+    <input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+    <button class="primary-button" id="adminLoginButton" type="submit">Masuk</button>
+    <p class="status" id="adminLoginStatus" role="status" aria-live="polite"></p>
+   </form>
+  </section>
+  <a class="back-link" href="index.html">← Kembali ke website</a>
+ </main>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+ <script src="supabase-client.js?v=20261202-admin-username"></script>
+ <script src="admin.js?v=20261202-admin-username"></script>
+</body>
+</html>
